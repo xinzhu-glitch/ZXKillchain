@@ -1,0 +1,18 @@
+Phase 1 Static Single Wave Summary
+Strike efficiency: 7134.6246
+Weapon cost: 2040.0000
+Threat damage: 1645.2000
+
+Assignments:
+T1: R1 -> C3 -> S10 | kill_probability=0.7421
+T5: R25 -> C3 -> S4 | kill_probability=0.7421
+T9: R5 -> C1 -> S28 | kill_probability=0.7421
+T13: R17 -> C1 -> S20 | kill_probability=0.7333
+T17: R5 -> C3 -> S8 | kill_probability=0.7333
+T3: R17 -> C2 -> S12 | kill_probability=0.7518
+T7: R13 -> C1 -> S18 | kill_probability=0.7598
+T11: R21 -> C2 -> S6 | kill_probability=0.7518
+T15: R16 -> C4 -> S16 | kill_probability=0.7264
+T19: R21 -> C2 -> S30 | kill_probability=0.7518
+T4: R16 -> C4 -> S22 | kill_probability=0.7264
+T8: R24 -> C4 -> S3 | kill_probability=0.7005

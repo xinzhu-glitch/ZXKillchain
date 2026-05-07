@@ -1,0 +1,23 @@
+Phase 2 Dynamic Single Wave Summary
+Strike efficiency: 12885.8905
+Weapon cost: 3445.0000
+Threat damage: 4209.8000
+Combat effect score: 5231.0905
+Resource efficiency: 1.6834
+Target coverage ratio: 1.0000
+Target neutralization rate: 1.0000
+Avg kill probability: 0.7621 (std=0.0076)
+Avg strikes/assignment: 1.0000
+Assignments/step: 3.3333
+Total steps: 6
+Targets neutralized: 20/20
+Assignments total: 20
+Gaussian noise enabled: False (std=2.000)
+
+Step records:
+step=0 active_before=20 active_after=17 assigned=T1, T4, T2
+step=1 active_before=17 active_after=7 assigned=T13, T8, T5, T17, T9, T12, T14, T10, T16, T6
+step=2 active_before=7 active_after=2 assigned=T20, T3, T11, T7, T18
+step=3 active_before=2 active_after=0 assigned=T19, T15
+step=4 active_before=0 active_after=0 assigned=none
+step=5 active_before=0 active_after=0 assigned=none

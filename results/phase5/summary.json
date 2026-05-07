@@ -1,0 +1,467 @@
+{
+  "phase": "phase5_strategy_evaluation",
+  "algorithm": "BGWO Strategy Evaluation",
+  "phase4_penetration_model": {
+    "outer_x": 160.0,
+    "inner_x": 64.0,
+    "distance_power": 1.0
+  },
+  "a_strategies": [
+    {
+      "name": "defense_first",
+      "defense_priority": 1.55,
+      "offense_priority": 0.85,
+      "strike_ammo_init": 5,
+      "cooldown_steps": 1
+    },
+    {
+      "name": "balanced",
+      "defense_priority": 1.3,
+      "offense_priority": 1.0,
+      "strike_ammo_init": 5,
+      "cooldown_steps": 1
+    },
+    {
+      "name": "counterstrike",
+      "defense_priority": 1.1,
+      "offense_priority": 1.22,
+      "strike_ammo_init": 5,
+      "cooldown_steps": 1
+    },
+    {
+      "name": "resource_saver",
+      "defense_priority": 1.25,
+      "offense_priority": 0.95,
+      "strike_ammo_init": 4,
+      "cooldown_steps": 2
+    }
+  ],
+  "b_strategies": [
+    {
+      "name": "uav_swarm",
+      "blue_layout": [
+        "uav",
+        "uav",
+        "uav",
+        "uav",
+        "missile_truck"
+      ],
+      "speed_scale": 1.15,
+      "threshold_shift": -0.02,
+      "value_scale": 0.95,
+      "red_hardening": 0.1
+    },
+    {
+      "name": "bomber_focus",
+      "blue_layout": [
+        "bomber",
+        "uav",
+        "bomber",
+        "missile_truck",
+        "uav"
+      ],
+      "speed_scale": 1.0,
+      "threshold_shift": 0.03,
+      "value_scale": 1.08,
+      "red_hardening": 0.2
+    },
+    {
+      "name": "armored_push",
+      "blue_layout": [
+        "tank",
+        "tank",
+        "missile_truck",
+        "bomber",
+        "missile_truck"
+      ],
+      "speed_scale": 0.88,
+      "threshold_shift": 0.02,
+      "value_scale": 1.05,
+      "red_hardening": 0.25
+    },
+    {
+      "name": "decoy_mix",
+      "blue_layout": [
+        "uav",
+        "uav",
+        "tank",
+        "bomber",
+        "missile_truck"
+      ],
+      "speed_scale": 1.05,
+      "threshold_shift": 0.0,
+      "value_scale": 1.0,
+      "red_hardening": 0.15
+    }
+  ],
+  "results": [
+    {
+      "a_strategy": "resource_saver",
+      "b_strategy": "uav_swarm",
+      "scenario": {
+        "defense_priority": 1.25,
+        "offense_priority": 0.95,
+        "strike_ammo_init": 4,
+        "cooldown_steps": 2
+      },
+      "metrics": {
+        "defense_rate": 0.65,
+        "offense_rate": 0.5,
+        "key_survival": 1.0,
+        "ammo_used_ratio": 0.125,
+        "response_speed": 0.3736,
+        "composite_score": 0.6944,
+        "neutralized_blue": 13,
+        "neutralized_red": 2,
+        "key_assets_remaining": 6,
+        "steps_executed": 8,
+        "runtime_seconds": 37.0484
+      }
+    },
+    {
+      "a_strategy": "counterstrike",
+      "b_strategy": "uav_swarm",
+      "scenario": {
+        "defense_priority": 1.1,
+        "offense_priority": 1.22,
+        "strike_ammo_init": 5,
+        "cooldown_steps": 1
+      },
+      "metrics": {
+        "defense_rate": 0.6,
+        "offense_rate": 0.5,
+        "key_survival": 1.0,
+        "ammo_used_ratio": 0.0933,
+        "response_speed": 0.3929,
+        "composite_score": 0.6798,
+        "neutralized_blue": 12,
+        "neutralized_red": 2,
+        "key_assets_remaining": 6,
+        "steps_executed": 8,
+        "runtime_seconds": 43.2981
+      }
+    },
+    {
+      "a_strategy": "balanced",
+      "b_strategy": "decoy_mix",
+      "scenario": {
+        "defense_priority": 1.3,
+        "offense_priority": 1.0,
+        "strike_ammo_init": 5,
+        "cooldown_steps": 1
+      },
+      "metrics": {
+        "defense_rate": 0.55,
+        "offense_rate": 0.5,
+        "key_survival": 1.0,
+        "ammo_used_ratio": 0.0867,
+        "response_speed": 0.3766,
+        "composite_score": 0.6597,
+        "neutralized_blue": 11,
+        "neutralized_red": 2,
+        "key_assets_remaining": 6,
+        "steps_executed": 8,
+        "runtime_seconds": 24.3871
+      }
+    },
+    {
+      "a_strategy": "counterstrike",
+      "b_strategy": "bomber_focus",
+      "scenario": {
+        "defense_priority": 1.1,
+        "offense_priority": 1.22,
+        "strike_ammo_init": 5,
+        "cooldown_steps": 1
+      },
+      "metrics": {
+        "defense_rate": 0.55,
+        "offense_rate": 0.5,
+        "key_survival": 1.0,
+        "ammo_used_ratio": 0.0867,
+        "response_speed": 0.2987,
+        "composite_score": 0.6519,
+        "neutralized_blue": 11,
+        "neutralized_red": 2,
+        "key_assets_remaining": 6,
+        "steps_executed": 8,
+        "runtime_seconds": 27.3824
+      }
+    },
+    {
+      "a_strategy": "resource_saver",
+      "b_strategy": "armored_push",
+      "scenario": {
+        "defense_priority": 1.25,
+        "offense_priority": 0.95,
+        "strike_ammo_init": 4,
+        "cooldown_steps": 2
+      },
+      "metrics": {
+        "defense_rate": 0.6,
+        "offense_rate": 0.5,
+        "key_survival": 1.0,
+        "ammo_used_ratio": 0.1167,
+        "response_speed": 0.131,
+        "composite_score": 0.6518,
+        "neutralized_blue": 12,
+        "neutralized_red": 2,
+        "key_assets_remaining": 6,
+        "steps_executed": 8,
+        "runtime_seconds": 9.4689
+      }
+    },
+    {
+      "a_strategy": "resource_saver",
+      "b_strategy": "bomber_focus",
+      "scenario": {
+        "defense_priority": 1.25,
+        "offense_priority": 0.95,
+        "strike_ammo_init": 4,
+        "cooldown_steps": 2
+      },
+      "metrics": {
+        "defense_rate": 0.65,
+        "offense_rate": 0.5,
+        "key_survival": 0.8333,
+        "ammo_used_ratio": 0.125,
+        "response_speed": 0.2967,
+        "composite_score": 0.6467,
+        "neutralized_blue": 13,
+        "neutralized_red": 2,
+        "key_assets_remaining": 5,
+        "steps_executed": 8,
+        "runtime_seconds": 23.5154
+      }
+    },
+    {
+      "a_strategy": "defense_first",
+      "b_strategy": "uav_swarm",
+      "scenario": {
+        "defense_priority": 1.55,
+        "offense_priority": 0.85,
+        "strike_ammo_init": 5,
+        "cooldown_steps": 1
+      },
+      "metrics": {
+        "defense_rate": 0.55,
+        "offense_rate": 0.5,
+        "key_survival": 0.8333,
+        "ammo_used_ratio": 0.0867,
+        "response_speed": 0.3896,
+        "composite_score": 0.621,
+        "neutralized_blue": 11,
+        "neutralized_red": 2,
+        "key_assets_remaining": 5,
+        "steps_executed": 8,
+        "runtime_seconds": 47.2814
+      }
+    },
+    {
+      "a_strategy": "resource_saver",
+      "b_strategy": "decoy_mix",
+      "scenario": {
+        "defense_priority": 1.25,
+        "offense_priority": 0.95,
+        "strike_ammo_init": 4,
+        "cooldown_steps": 2
+      },
+      "metrics": {
+        "defense_rate": 0.65,
+        "offense_rate": 0.5,
+        "key_survival": 0.6667,
+        "ammo_used_ratio": 0.125,
+        "response_speed": 0.3626,
+        "composite_score": 0.6133,
+        "neutralized_blue": 13,
+        "neutralized_red": 2,
+        "key_assets_remaining": 4,
+        "steps_executed": 8,
+        "runtime_seconds": 17.7228
+      }
+    },
+    {
+      "a_strategy": "defense_first",
+      "b_strategy": "bomber_focus",
+      "scenario": {
+        "defense_priority": 1.55,
+        "offense_priority": 0.85,
+        "strike_ammo_init": 5,
+        "cooldown_steps": 1
+      },
+      "metrics": {
+        "defense_rate": 0.55,
+        "offense_rate": 0.5,
+        "key_survival": 0.8333,
+        "ammo_used_ratio": 0.0867,
+        "response_speed": 0.2987,
+        "composite_score": 0.6119,
+        "neutralized_blue": 11,
+        "neutralized_red": 2,
+        "key_assets_remaining": 5,
+        "steps_executed": 8,
+        "runtime_seconds": 27.5406
+      }
+    },
+    {
+      "a_strategy": "balanced",
+      "b_strategy": "bomber_focus",
+      "scenario": {
+        "defense_priority": 1.3,
+        "offense_priority": 1.0,
+        "strike_ammo_init": 5,
+        "cooldown_steps": 1
+      },
+      "metrics": {
+        "defense_rate": 0.55,
+        "offense_rate": 0.5,
+        "key_survival": 0.8333,
+        "ammo_used_ratio": 0.0867,
+        "response_speed": 0.2987,
+        "composite_score": 0.6119,
+        "neutralized_blue": 11,
+        "neutralized_red": 2,
+        "key_assets_remaining": 5,
+        "steps_executed": 8,
+        "runtime_seconds": 28.1729
+      }
+    },
+    {
+      "a_strategy": "balanced",
+      "b_strategy": "armored_push",
+      "scenario": {
+        "defense_priority": 1.3,
+        "offense_priority": 1.0,
+        "strike_ammo_init": 5,
+        "cooldown_steps": 1
+      },
+      "metrics": {
+        "defense_rate": 0.55,
+        "offense_rate": 0.5,
+        "key_survival": 0.8333,
+        "ammo_used_ratio": 0.0867,
+        "response_speed": 0.1429,
+        "composite_score": 0.5964,
+        "neutralized_blue": 11,
+        "neutralized_red": 2,
+        "key_assets_remaining": 5,
+        "steps_executed": 8,
+        "runtime_seconds": 9.5166
+      }
+    },
+    {
+      "a_strategy": "counterstrike",
+      "b_strategy": "armored_push",
+      "scenario": {
+        "defense_priority": 1.1,
+        "offense_priority": 1.22,
+        "strike_ammo_init": 5,
+        "cooldown_steps": 1
+      },
+      "metrics": {
+        "defense_rate": 0.55,
+        "offense_rate": 0.5,
+        "key_survival": 0.8333,
+        "ammo_used_ratio": 0.0867,
+        "response_speed": 0.1429,
+        "composite_score": 0.5964,
+        "neutralized_blue": 11,
+        "neutralized_red": 2,
+        "key_assets_remaining": 5,
+        "steps_executed": 8,
+        "runtime_seconds": 9.3875
+      }
+    },
+    {
+      "a_strategy": "defense_first",
+      "b_strategy": "armored_push",
+      "scenario": {
+        "defense_priority": 1.55,
+        "offense_priority": 0.85,
+        "strike_ammo_init": 5,
+        "cooldown_steps": 1
+      },
+      "metrics": {
+        "defense_rate": 0.55,
+        "offense_rate": 0.5,
+        "key_survival": 0.6667,
+        "ammo_used_ratio": 0.0867,
+        "response_speed": 0.1429,
+        "composite_score": 0.5564,
+        "neutralized_blue": 11,
+        "neutralized_red": 2,
+        "key_assets_remaining": 4,
+        "steps_executed": 8,
+        "runtime_seconds": 9.4107
+      }
+    },
+    {
+      "a_strategy": "balanced",
+      "b_strategy": "uav_swarm",
+      "scenario": {
+        "defense_priority": 1.3,
+        "offense_priority": 1.0,
+        "strike_ammo_init": 5,
+        "cooldown_steps": 1
+      },
+      "metrics": {
+        "defense_rate": 0.55,
+        "offense_rate": 0.5,
+        "key_survival": 0.5,
+        "ammo_used_ratio": 0.0867,
+        "response_speed": 0.3896,
+        "composite_score": 0.541,
+        "neutralized_blue": 11,
+        "neutralized_red": 2,
+        "key_assets_remaining": 3,
+        "steps_executed": 8,
+        "runtime_seconds": 47.5219
+      }
+    },
+    {
+      "a_strategy": "counterstrike",
+      "b_strategy": "decoy_mix",
+      "scenario": {
+        "defense_priority": 1.1,
+        "offense_priority": 1.22,
+        "strike_ammo_init": 5,
+        "cooldown_steps": 1
+      },
+      "metrics": {
+        "defense_rate": 0.55,
+        "offense_rate": 0.5,
+        "key_survival": 0.5,
+        "ammo_used_ratio": 0.0867,
+        "response_speed": 0.3766,
+        "composite_score": 0.5397,
+        "neutralized_blue": 11,
+        "neutralized_red": 2,
+        "key_assets_remaining": 3,
+        "steps_executed": 8,
+        "runtime_seconds": 24.5139
+      }
+    },
+    {
+      "a_strategy": "defense_first",
+      "b_strategy": "decoy_mix",
+      "scenario": {
+        "defense_priority": 1.55,
+        "offense_priority": 0.85,
+        "strike_ammo_init": 5,
+        "cooldown_steps": 1
+      },
+      "metrics": {
+        "defense_rate": 0.55,
+        "offense_rate": 0.5,
+        "key_survival": 0.3333,
+        "ammo_used_ratio": 0.0867,
+        "response_speed": 0.3766,
+        "composite_score": 0.4997,
+        "neutralized_blue": 11,
+        "neutralized_red": 2,
+        "key_assets_remaining": 2,
+        "steps_executed": 8,
+        "runtime_seconds": 24.6452
+      }
+    }
+  ]
+}

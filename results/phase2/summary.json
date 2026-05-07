@@ -1,0 +1,1619 @@
+{
+  "phase": "phase2_dynamic_single_wave",
+  "scenario": {
+    "dt": 1.0,
+    "total_steps": 6,
+    "rng_seed": 2026,
+    "targets": [
+      {
+        "name": "T1",
+        "category": "uav",
+        "position": [
+          132.0,
+          18.0
+        ],
+        "velocity": [
+          -11.0,
+          2.0
+        ],
+        "value": 780.0,
+        "damage_threshold": 0.53,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T2",
+        "category": "uav",
+        "position": [
+          136.0,
+          48.0
+        ],
+        "velocity": [
+          -12.0,
+          -1.5
+        ],
+        "value": 760.0,
+        "damage_threshold": 0.54,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T3",
+        "category": "bomber",
+        "position": [
+          145.0,
+          80.0
+        ],
+        "velocity": [
+          -10.0,
+          0.0
+        ],
+        "value": 980.0,
+        "damage_threshold": 0.6,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T4",
+        "category": "missile_truck",
+        "position": [
+          138.0,
+          110.0
+        ],
+        "velocity": [
+          -9.0,
+          -2.0
+        ],
+        "value": 860.0,
+        "damage_threshold": 0.56,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T5",
+        "category": "uav",
+        "position": [
+          136.0,
+          20.0
+        ],
+        "velocity": [
+          -11.33,
+          2.06
+        ],
+        "value": 780.0,
+        "damage_threshold": 0.53,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T6",
+        "category": "uav",
+        "position": [
+          140.0,
+          50.0
+        ],
+        "velocity": [
+          -12.36,
+          -1.545
+        ],
+        "value": 760.0,
+        "damage_threshold": 0.54,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T7",
+        "category": "bomber",
+        "position": [
+          149.0,
+          82.0
+        ],
+        "velocity": [
+          -10.3,
+          0.0
+        ],
+        "value": 980.0,
+        "damage_threshold": 0.6,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T8",
+        "category": "missile_truck",
+        "position": [
+          142.0,
+          112.0
+        ],
+        "velocity": [
+          -9.27,
+          -2.06
+        ],
+        "value": 860.0,
+        "damage_threshold": 0.56,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T9",
+        "category": "uav",
+        "position": [
+          140.0,
+          22.0
+        ],
+        "velocity": [
+          -11.66,
+          2.12
+        ],
+        "value": 780.0,
+        "damage_threshold": 0.53,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T10",
+        "category": "uav",
+        "position": [
+          144.0,
+          52.0
+        ],
+        "velocity": [
+          -12.72,
+          -1.59
+        ],
+        "value": 760.0,
+        "damage_threshold": 0.54,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T11",
+        "category": "bomber",
+        "position": [
+          153.0,
+          84.0
+        ],
+        "velocity": [
+          -10.600000000000001,
+          0.0
+        ],
+        "value": 980.0,
+        "damage_threshold": 0.6,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T12",
+        "category": "missile_truck",
+        "position": [
+          146.0,
+          114.0
+        ],
+        "velocity": [
+          -9.540000000000001,
+          -2.12
+        ],
+        "value": 860.0,
+        "damage_threshold": 0.56,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T13",
+        "category": "uav",
+        "position": [
+          144.0,
+          24.0
+        ],
+        "velocity": [
+          -11.99,
+          2.18
+        ],
+        "value": 780.0,
+        "damage_threshold": 0.53,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T14",
+        "category": "uav",
+        "position": [
+          148.0,
+          54.0
+        ],
+        "velocity": [
+          -13.080000000000002,
+          -1.6350000000000002
+        ],
+        "value": 760.0,
+        "damage_threshold": 0.54,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T15",
+        "category": "bomber",
+        "position": [
+          157.0,
+          86.0
+        ],
+        "velocity": [
+          -10.9,
+          0.0
+        ],
+        "value": 980.0,
+        "damage_threshold": 0.6,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T16",
+        "category": "missile_truck",
+        "position": [
+          150.0,
+          116.0
+        ],
+        "velocity": [
+          -9.81,
+          -2.18
+        ],
+        "value": 860.0,
+        "damage_threshold": 0.56,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T17",
+        "category": "uav",
+        "position": [
+          148.0,
+          26.0
+        ],
+        "velocity": [
+          -12.32,
+          2.24
+        ],
+        "value": 780.0,
+        "damage_threshold": 0.53,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T18",
+        "category": "uav",
+        "position": [
+          152.0,
+          56.0
+        ],
+        "velocity": [
+          -13.440000000000001,
+          -1.6800000000000002
+        ],
+        "value": 760.0,
+        "damage_threshold": 0.54,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T19",
+        "category": "bomber",
+        "position": [
+          161.0,
+          88.0
+        ],
+        "velocity": [
+          -11.200000000000001,
+          0.0
+        ],
+        "value": 980.0,
+        "damage_threshold": 0.6,
+        "active": true,
+        "neutralized_at_step": null
+      },
+      {
+        "name": "T20",
+        "category": "missile_truck",
+        "position": [
+          154.0,
+          118.0
+        ],
+        "velocity": [
+          -10.080000000000002,
+          -2.24
+        ],
+        "value": 860.0,
+        "damage_threshold": 0.56,
+        "active": true,
+        "neutralized_at_step": null
+      }
+    ]
+  },
+  "step_records": [
+    {
+      "step": 0,
+      "active_targets_before": 20,
+      "active_targets_after": 17,
+      "assignments": [
+        {
+          "step": 0,
+          "target": "T1",
+          "recon": "R25",
+          "command": "C1",
+          "strikes": [
+            "S28"
+          ],
+          "kill_probability": 0.75981,
+          "target_value": 780.0,
+          "target_position": [
+            132.0,
+            18.0
+          ]
+        },
+        {
+          "step": 0,
+          "target": "T4",
+          "recon": "R16",
+          "command": "C4",
+          "strikes": [
+            "S18"
+          ],
+          "kill_probability": 0.761024,
+          "target_value": 860.0,
+          "target_position": [
+            138.0,
+            110.0
+          ]
+        },
+        {
+          "step": 0,
+          "target": "T2",
+          "recon": "R25",
+          "command": "C1",
+          "strikes": [
+            "S22"
+          ],
+          "kill_probability": 0.75981,
+          "target_value": 760.0,
+          "target_position": [
+            136.0,
+            48.0
+          ]
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "active_targets_before": 17,
+      "active_targets_after": 7,
+      "assignments": [
+        {
+          "step": 1,
+          "target": "T13",
+          "recon": "R17",
+          "command": "C1",
+          "strikes": [
+            "S10"
+          ],
+          "kill_probability": 0.75981,
+          "target_value": 780.0,
+          "target_position": [
+            132.01,
+            26.18
+          ]
+        },
+        {
+          "step": 1,
+          "target": "T8",
+          "recon": "R4",
+          "command": "C4",
+          "strikes": [
+            "S18"
+          ],
+          "kill_probability": 0.761024,
+          "target_value": 860.0,
+          "target_position": [
+            132.73,
+            109.94
+          ]
+        },
+        {
+          "step": 1,
+          "target": "T5",
+          "recon": "R5",
+          "command": "C1",
+          "strikes": [
+            "S28"
+          ],
+          "kill_probability": 0.75981,
+          "target_value": 780.0,
+          "target_position": [
+            124.67,
+            22.06
+          ]
+        },
+        {
+          "step": 1,
+          "target": "T17",
+          "recon": "R25",
+          "command": "C3",
+          "strikes": [
+            "S16"
+          ],
+          "kill_probability": 0.75981,
+          "target_value": 780.0,
+          "target_position": [
+            135.68,
+            28.240000000000002
+          ]
+        },
+        {
+          "step": 1,
+          "target": "T9",
+          "recon": "R9",
+          "command": "C1",
+          "strikes": [
+            "S20"
+          ],
+          "kill_probability": 0.750975,
+          "target_value": 780.0,
+          "target_position": [
+            128.34,
+            24.12
+          ]
+        },
+        {
+          "step": 1,
+          "target": "T12",
+          "recon": "R16",
+          "command": "C4",
+          "strikes": [
+            "S12"
+          ],
+          "kill_probability": 0.761024,
+          "target_value": 860.0,
+          "target_position": [
+            136.46,
+            111.88
+          ]
+        },
+        {
+          "step": 1,
+          "target": "T14",
+          "recon": "R25",
+          "command": "C3",
+          "strikes": [
+            "S26"
+          ],
+          "kill_probability": 0.750975,
+          "target_value": 760.0,
+          "target_position": [
+            134.92,
+            52.365
+          ]
+        },
+        {
+          "step": 1,
+          "target": "T10",
+          "recon": "R25",
+          "command": "C3",
+          "strikes": [
+            "S4"
+          ],
+          "kill_probability": 0.75981,
+          "target_value": 760.0,
+          "target_position": [
+            131.28,
+            50.41
+          ]
+        },
+        {
+          "step": 1,
+          "target": "T16",
+          "recon": "R24",
+          "command": "C4",
+          "strikes": [
+            "S6"
+          ],
+          "kill_probability": 0.761024,
+          "target_value": 860.0,
+          "target_position": [
+            140.19,
+            113.82
+          ]
+        },
+        {
+          "step": 1,
+          "target": "T6",
+          "recon": "R21",
+          "command": "C2",
+          "strikes": [
+            "S22"
+          ],
+          "kill_probability": 0.7518119999999999,
+          "target_value": 760.0,
+          "target_position": [
+            127.64,
+            48.455
+          ]
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "active_targets_before": 7,
+      "active_targets_after": 2,
+      "assignments": [
+        {
+          "step": 2,
+          "target": "T20",
+          "recon": "R8",
+          "command": "C2",
+          "strikes": [
+            "S12"
+          ],
+          "kill_probability": 0.761024,
+          "target_value": 860.0,
+          "target_position": [
+            133.83999999999997,
+            113.52000000000001
+          ]
+        },
+        {
+          "step": 2,
+          "target": "T3",
+          "recon": "R25",
+          "command": "C1",
+          "strikes": [
+            "S30"
+          ],
+          "kill_probability": 0.77748,
+          "target_value": 980.0,
+          "target_position": [
+            125.0,
+            80.0
+          ]
+        },
+        {
+          "step": 2,
+          "target": "T11",
+          "recon": "R24",
+          "command": "C4",
+          "strikes": [
+            "S18"
+          ],
+          "kill_probability": 0.761024,
+          "target_value": 980.0,
+          "target_position": [
+            131.8,
+            84.0
+          ]
+        },
+        {
+          "step": 2,
+          "target": "T7",
+          "recon": "R8",
+          "command": "C3",
+          "strikes": [
+            "S24"
+          ],
+          "kill_probability": 0.76912,
+          "target_value": 980.0,
+          "target_position": [
+            128.39999999999998,
+            82.0
+          ]
+        },
+        {
+          "step": 2,
+          "target": "T18",
+          "recon": "R9",
+          "command": "C3",
+          "strikes": [
+            "S6"
+          ],
+          "kill_probability": 0.77748,
+          "target_value": 760.0,
+          "target_position": [
+            125.12,
+            52.64
+          ]
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "active_targets_before": 2,
+      "active_targets_after": 0,
+      "assignments": [
+        {
+          "step": 3,
+          "target": "T19",
+          "recon": "R16",
+          "command": "C2",
+          "strikes": [
+            "S12"
+          ],
+          "kill_probability": 0.761024,
+          "target_value": 980.0,
+          "target_position": [
+            127.40000000000002,
+            88.0
+          ]
+        },
+        {
+          "step": 3,
+          "target": "T15",
+          "recon": "R25",
+          "command": "C3",
+          "strikes": [
+            "S18"
+          ],
+          "kill_probability": 0.77748,
+          "target_value": 980.0,
+          "target_position": [
+            124.29999999999998,
+            86.0
+          ]
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "active_targets_before": 0,
+      "active_targets_after": 0,
+      "assignments": []
+    },
+    {
+      "step": 5,
+      "active_targets_before": 0,
+      "active_targets_after": 0,
+      "assignments": []
+    }
+  ],
+  "final_targets": [
+    {
+      "name": "T1",
+      "category": "uav",
+      "position": [
+        132.0,
+        18.0
+      ],
+      "velocity": [
+        -11.0,
+        2.0
+      ],
+      "value": 780.0,
+      "damage_threshold": 0.53,
+      "active": false,
+      "neutralized_at_step": 0
+    },
+    {
+      "name": "T2",
+      "category": "uav",
+      "position": [
+        136.0,
+        48.0
+      ],
+      "velocity": [
+        -12.0,
+        -1.5
+      ],
+      "value": 760.0,
+      "damage_threshold": 0.54,
+      "active": false,
+      "neutralized_at_step": 0
+    },
+    {
+      "name": "T3",
+      "category": "bomber",
+      "position": [
+        125.0,
+        80.0
+      ],
+      "velocity": [
+        -10.0,
+        0.0
+      ],
+      "value": 980.0,
+      "damage_threshold": 0.6,
+      "active": false,
+      "neutralized_at_step": 2
+    },
+    {
+      "name": "T4",
+      "category": "missile_truck",
+      "position": [
+        138.0,
+        110.0
+      ],
+      "velocity": [
+        -9.0,
+        -2.0
+      ],
+      "value": 860.0,
+      "damage_threshold": 0.56,
+      "active": false,
+      "neutralized_at_step": 0
+    },
+    {
+      "name": "T5",
+      "category": "uav",
+      "position": [
+        124.67,
+        22.06
+      ],
+      "velocity": [
+        -11.33,
+        2.06
+      ],
+      "value": 780.0,
+      "damage_threshold": 0.53,
+      "active": false,
+      "neutralized_at_step": 1
+    },
+    {
+      "name": "T6",
+      "category": "uav",
+      "position": [
+        127.64,
+        48.455
+      ],
+      "velocity": [
+        -12.36,
+        -1.545
+      ],
+      "value": 760.0,
+      "damage_threshold": 0.54,
+      "active": false,
+      "neutralized_at_step": 1
+    },
+    {
+      "name": "T7",
+      "category": "bomber",
+      "position": [
+        128.39999999999998,
+        82.0
+      ],
+      "velocity": [
+        -10.3,
+        0.0
+      ],
+      "value": 980.0,
+      "damage_threshold": 0.6,
+      "active": false,
+      "neutralized_at_step": 2
+    },
+    {
+      "name": "T8",
+      "category": "missile_truck",
+      "position": [
+        132.73,
+        109.94
+      ],
+      "velocity": [
+        -9.27,
+        -2.06
+      ],
+      "value": 860.0,
+      "damage_threshold": 0.56,
+      "active": false,
+      "neutralized_at_step": 1
+    },
+    {
+      "name": "T9",
+      "category": "uav",
+      "position": [
+        128.34,
+        24.12
+      ],
+      "velocity": [
+        -11.66,
+        2.12
+      ],
+      "value": 780.0,
+      "damage_threshold": 0.53,
+      "active": false,
+      "neutralized_at_step": 1
+    },
+    {
+      "name": "T10",
+      "category": "uav",
+      "position": [
+        131.28,
+        50.41
+      ],
+      "velocity": [
+        -12.72,
+        -1.59
+      ],
+      "value": 760.0,
+      "damage_threshold": 0.54,
+      "active": false,
+      "neutralized_at_step": 1
+    },
+    {
+      "name": "T11",
+      "category": "bomber",
+      "position": [
+        131.8,
+        84.0
+      ],
+      "velocity": [
+        -10.600000000000001,
+        0.0
+      ],
+      "value": 980.0,
+      "damage_threshold": 0.6,
+      "active": false,
+      "neutralized_at_step": 2
+    },
+    {
+      "name": "T12",
+      "category": "missile_truck",
+      "position": [
+        136.46,
+        111.88
+      ],
+      "velocity": [
+        -9.540000000000001,
+        -2.12
+      ],
+      "value": 860.0,
+      "damage_threshold": 0.56,
+      "active": false,
+      "neutralized_at_step": 1
+    },
+    {
+      "name": "T13",
+      "category": "uav",
+      "position": [
+        132.01,
+        26.18
+      ],
+      "velocity": [
+        -11.99,
+        2.18
+      ],
+      "value": 780.0,
+      "damage_threshold": 0.53,
+      "active": false,
+      "neutralized_at_step": 1
+    },
+    {
+      "name": "T14",
+      "category": "uav",
+      "position": [
+        134.92,
+        52.365
+      ],
+      "velocity": [
+        -13.080000000000002,
+        -1.6350000000000002
+      ],
+      "value": 760.0,
+      "damage_threshold": 0.54,
+      "active": false,
+      "neutralized_at_step": 1
+    },
+    {
+      "name": "T15",
+      "category": "bomber",
+      "position": [
+        124.29999999999998,
+        86.0
+      ],
+      "velocity": [
+        -10.9,
+        0.0
+      ],
+      "value": 980.0,
+      "damage_threshold": 0.6,
+      "active": false,
+      "neutralized_at_step": 3
+    },
+    {
+      "name": "T16",
+      "category": "missile_truck",
+      "position": [
+        140.19,
+        113.82
+      ],
+      "velocity": [
+        -9.81,
+        -2.18
+      ],
+      "value": 860.0,
+      "damage_threshold": 0.56,
+      "active": false,
+      "neutralized_at_step": 1
+    },
+    {
+      "name": "T17",
+      "category": "uav",
+      "position": [
+        135.68,
+        28.240000000000002
+      ],
+      "velocity": [
+        -12.32,
+        2.24
+      ],
+      "value": 780.0,
+      "damage_threshold": 0.53,
+      "active": false,
+      "neutralized_at_step": 1
+    },
+    {
+      "name": "T18",
+      "category": "uav",
+      "position": [
+        125.12,
+        52.64
+      ],
+      "velocity": [
+        -13.440000000000001,
+        -1.6800000000000002
+      ],
+      "value": 760.0,
+      "damage_threshold": 0.54,
+      "active": false,
+      "neutralized_at_step": 2
+    },
+    {
+      "name": "T19",
+      "category": "bomber",
+      "position": [
+        127.40000000000002,
+        88.0
+      ],
+      "velocity": [
+        -11.200000000000001,
+        0.0
+      ],
+      "value": 980.0,
+      "damage_threshold": 0.6,
+      "active": false,
+      "neutralized_at_step": 3
+    },
+    {
+      "name": "T20",
+      "category": "missile_truck",
+      "position": [
+        133.83999999999997,
+        113.52000000000001
+      ],
+      "velocity": [
+        -10.080000000000002,
+        -2.24
+      ],
+      "value": 860.0,
+      "damage_threshold": 0.56,
+      "active": false,
+      "neutralized_at_step": 2
+    }
+  ],
+  "trajectory_history": {
+    "T1": [
+      [
+        132.0,
+        18.0
+      ],
+      [
+        132.0,
+        18.0
+      ],
+      [
+        132.0,
+        18.0
+      ],
+      [
+        132.0,
+        18.0
+      ],
+      [
+        132.0,
+        18.0
+      ],
+      [
+        132.0,
+        18.0
+      ],
+      [
+        132.0,
+        18.0
+      ]
+    ],
+    "T2": [
+      [
+        136.0,
+        48.0
+      ],
+      [
+        136.0,
+        48.0
+      ],
+      [
+        136.0,
+        48.0
+      ],
+      [
+        136.0,
+        48.0
+      ],
+      [
+        136.0,
+        48.0
+      ],
+      [
+        136.0,
+        48.0
+      ],
+      [
+        136.0,
+        48.0
+      ]
+    ],
+    "T3": [
+      [
+        145.0,
+        80.0
+      ],
+      [
+        135.0,
+        80.0
+      ],
+      [
+        125.0,
+        80.0
+      ],
+      [
+        125.0,
+        80.0
+      ],
+      [
+        125.0,
+        80.0
+      ],
+      [
+        125.0,
+        80.0
+      ],
+      [
+        125.0,
+        80.0
+      ]
+    ],
+    "T4": [
+      [
+        138.0,
+        110.0
+      ],
+      [
+        138.0,
+        110.0
+      ],
+      [
+        138.0,
+        110.0
+      ],
+      [
+        138.0,
+        110.0
+      ],
+      [
+        138.0,
+        110.0
+      ],
+      [
+        138.0,
+        110.0
+      ],
+      [
+        138.0,
+        110.0
+      ]
+    ],
+    "T5": [
+      [
+        136.0,
+        20.0
+      ],
+      [
+        124.67,
+        22.06
+      ],
+      [
+        124.67,
+        22.06
+      ],
+      [
+        124.67,
+        22.06
+      ],
+      [
+        124.67,
+        22.06
+      ],
+      [
+        124.67,
+        22.06
+      ],
+      [
+        124.67,
+        22.06
+      ]
+    ],
+    "T6": [
+      [
+        140.0,
+        50.0
+      ],
+      [
+        127.64,
+        48.455
+      ],
+      [
+        127.64,
+        48.455
+      ],
+      [
+        127.64,
+        48.455
+      ],
+      [
+        127.64,
+        48.455
+      ],
+      [
+        127.64,
+        48.455
+      ],
+      [
+        127.64,
+        48.455
+      ]
+    ],
+    "T7": [
+      [
+        149.0,
+        82.0
+      ],
+      [
+        138.7,
+        82.0
+      ],
+      [
+        128.39999999999998,
+        82.0
+      ],
+      [
+        128.39999999999998,
+        82.0
+      ],
+      [
+        128.39999999999998,
+        82.0
+      ],
+      [
+        128.39999999999998,
+        82.0
+      ],
+      [
+        128.39999999999998,
+        82.0
+      ]
+    ],
+    "T8": [
+      [
+        142.0,
+        112.0
+      ],
+      [
+        132.73,
+        109.94
+      ],
+      [
+        132.73,
+        109.94
+      ],
+      [
+        132.73,
+        109.94
+      ],
+      [
+        132.73,
+        109.94
+      ],
+      [
+        132.73,
+        109.94
+      ],
+      [
+        132.73,
+        109.94
+      ]
+    ],
+    "T9": [
+      [
+        140.0,
+        22.0
+      ],
+      [
+        128.34,
+        24.12
+      ],
+      [
+        128.34,
+        24.12
+      ],
+      [
+        128.34,
+        24.12
+      ],
+      [
+        128.34,
+        24.12
+      ],
+      [
+        128.34,
+        24.12
+      ],
+      [
+        128.34,
+        24.12
+      ]
+    ],
+    "T10": [
+      [
+        144.0,
+        52.0
+      ],
+      [
+        131.28,
+        50.41
+      ],
+      [
+        131.28,
+        50.41
+      ],
+      [
+        131.28,
+        50.41
+      ],
+      [
+        131.28,
+        50.41
+      ],
+      [
+        131.28,
+        50.41
+      ],
+      [
+        131.28,
+        50.41
+      ]
+    ],
+    "T11": [
+      [
+        153.0,
+        84.0
+      ],
+      [
+        142.4,
+        84.0
+      ],
+      [
+        131.8,
+        84.0
+      ],
+      [
+        131.8,
+        84.0
+      ],
+      [
+        131.8,
+        84.0
+      ],
+      [
+        131.8,
+        84.0
+      ],
+      [
+        131.8,
+        84.0
+      ]
+    ],
+    "T12": [
+      [
+        146.0,
+        114.0
+      ],
+      [
+        136.46,
+        111.88
+      ],
+      [
+        136.46,
+        111.88
+      ],
+      [
+        136.46,
+        111.88
+      ],
+      [
+        136.46,
+        111.88
+      ],
+      [
+        136.46,
+        111.88
+      ],
+      [
+        136.46,
+        111.88
+      ]
+    ],
+    "T13": [
+      [
+        144.0,
+        24.0
+      ],
+      [
+        132.01,
+        26.18
+      ],
+      [
+        132.01,
+        26.18
+      ],
+      [
+        132.01,
+        26.18
+      ],
+      [
+        132.01,
+        26.18
+      ],
+      [
+        132.01,
+        26.18
+      ],
+      [
+        132.01,
+        26.18
+      ]
+    ],
+    "T14": [
+      [
+        148.0,
+        54.0
+      ],
+      [
+        134.92,
+        52.365
+      ],
+      [
+        134.92,
+        52.365
+      ],
+      [
+        134.92,
+        52.365
+      ],
+      [
+        134.92,
+        52.365
+      ],
+      [
+        134.92,
+        52.365
+      ],
+      [
+        134.92,
+        52.365
+      ]
+    ],
+    "T15": [
+      [
+        157.0,
+        86.0
+      ],
+      [
+        146.1,
+        86.0
+      ],
+      [
+        135.2,
+        86.0
+      ],
+      [
+        124.29999999999998,
+        86.0
+      ],
+      [
+        124.29999999999998,
+        86.0
+      ],
+      [
+        124.29999999999998,
+        86.0
+      ],
+      [
+        124.29999999999998,
+        86.0
+      ]
+    ],
+    "T16": [
+      [
+        150.0,
+        116.0
+      ],
+      [
+        140.19,
+        113.82
+      ],
+      [
+        140.19,
+        113.82
+      ],
+      [
+        140.19,
+        113.82
+      ],
+      [
+        140.19,
+        113.82
+      ],
+      [
+        140.19,
+        113.82
+      ],
+      [
+        140.19,
+        113.82
+      ]
+    ],
+    "T17": [
+      [
+        148.0,
+        26.0
+      ],
+      [
+        135.68,
+        28.240000000000002
+      ],
+      [
+        135.68,
+        28.240000000000002
+      ],
+      [
+        135.68,
+        28.240000000000002
+      ],
+      [
+        135.68,
+        28.240000000000002
+      ],
+      [
+        135.68,
+        28.240000000000002
+      ],
+      [
+        135.68,
+        28.240000000000002
+      ]
+    ],
+    "T18": [
+      [
+        152.0,
+        56.0
+      ],
+      [
+        138.56,
+        54.32
+      ],
+      [
+        125.12,
+        52.64
+      ],
+      [
+        125.12,
+        52.64
+      ],
+      [
+        125.12,
+        52.64
+      ],
+      [
+        125.12,
+        52.64
+      ],
+      [
+        125.12,
+        52.64
+      ]
+    ],
+    "T19": [
+      [
+        161.0,
+        88.0
+      ],
+      [
+        149.8,
+        88.0
+      ],
+      [
+        138.60000000000002,
+        88.0
+      ],
+      [
+        127.40000000000002,
+        88.0
+      ],
+      [
+        127.40000000000002,
+        88.0
+      ],
+      [
+        127.40000000000002,
+        88.0
+      ],
+      [
+        127.40000000000002,
+        88.0
+      ]
+    ],
+    "T20": [
+      [
+        154.0,
+        118.0
+      ],
+      [
+        143.92,
+        115.76
+      ],
+      [
+        133.83999999999997,
+        113.52000000000001
+      ],
+      [
+        133.83999999999997,
+        113.52000000000001
+      ],
+      [
+        133.83999999999997,
+        113.52000000000001
+      ],
+      [
+        133.83999999999997,
+        113.52000000000001
+      ],
+      [
+        133.83999999999997,
+        113.52000000000001
+      ]
+    ]
+  },
+  "metrics": {
+    "total_steps": 6,
+    "targets_total": 20,
+    "targets_neutralized": 20,
+    "targets_remaining": 0,
+    "assignments_total": 20,
+    "steps_with_assignments": 4,
+    "use_gaussian_noise": false,
+    "noise_std": 2.0,
+    "strike_efficiency": 12885.8905,
+    "weapon_cost": 3445.0,
+    "threat_damage": 4209.8,
+    "weapon_cost_unique": 2055.0,
+    "threat_damage_unique": 1784.8,
+    "target_coverage_ratio": 1.0,
+    "avg_kill_probability": 0.7621,
+    "kill_probability_std": 0.0076,
+    "avg_strikes_per_assignment": 1.0,
+    "assignments_per_step": 3.3333,
+    "resource_efficiency": 1.6834,
+    "combat_effect_score": 5231.0905,
+    "target_neutralization_rate": 1.0
+  }
+}

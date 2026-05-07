@@ -1,0 +1,453 @@
+{
+  "phase": "phase4_bidirectional_ops",
+  "algorithm": "Hybrid-BGWO",
+  "scenario": {
+    "war_scale": 0,
+    "dt": 1.0,
+    "total_steps": 8,
+    "strike_ammo_init": 5,
+    "strike_cooldown_steps": 1,
+    "defense_priority": 1.35,
+    "offense_priority": 1.0,
+    "penetration_model": {
+      "outer_x": 178.0,
+      "inner_x": 88.0,
+      "distance_power": 1.0
+    }
+  },
+  "runtime_options": {
+    "enable_dynamic_priority": false,
+    "defense_boost": 0.8,
+    "critical_asset_ratio": 0.6
+  },
+  "metrics": {
+    "steps_total": 8,
+    "blue_targets_total": 20,
+    "red_targets_total": 4,
+    "neutralized_blue": 11,
+    "neutralized_red": 2,
+    "blue_remaining": 9,
+    "red_remaining": 2,
+    "key_assets_initial": 6,
+    "key_assets_remaining": 2,
+    "assignments_total": 13,
+    "contention_total": 2,
+    "strike_efficiency": 8966.7117,
+    "weapon_cost": 2332.0,
+    "threat_damage": 3526.6,
+    "weapon_cost_unique": 888.0,
+    "threat_damage_unique": 1980.9,
+    "target_coverage_ratio": 0.5417,
+    "avg_kill_probability": 0.7751,
+    "kill_probability_std": 0.0104,
+    "avg_strikes_per_assignment": 1.0,
+    "assignments_per_step": 1.625,
+    "resource_efficiency": 1.5305,
+    "combat_effect_score": 3108.1117,
+    "target_neutralization_rate": 0.5417,
+    "defense_assignments": 11.0,
+    "defense_efficiency": 7520.9143,
+    "offense_assignments": 2.0,
+    "offense_efficiency": 1445.7974
+  },
+  "step_records": [
+    {
+      "step": 0,
+      "defense_priority_used": 1.35,
+      "offense_priority_used": 1.0,
+      "active_blue_before": 20,
+      "active_red_before": 4,
+      "defense_assignments": 0,
+      "offense_assignments": 0,
+      "contention_count": 0,
+      "neutralized_blue": 0,
+      "neutralized_red": 0,
+      "active_blue_after": 20,
+      "active_red_after": 4,
+      "key_assets_remaining": 6
+    },
+    {
+      "step": 1,
+      "defense_priority_used": 1.35,
+      "offense_priority_used": 1.0,
+      "active_blue_before": 20,
+      "active_red_before": 4,
+      "defense_assignments": 0,
+      "offense_assignments": 1,
+      "contention_count": 0,
+      "neutralized_blue": 0,
+      "neutralized_red": 1,
+      "active_blue_after": 20,
+      "active_red_after": 3,
+      "key_assets_remaining": 6
+    },
+    {
+      "step": 2,
+      "defense_priority_used": 1.35,
+      "offense_priority_used": 1.0,
+      "active_blue_before": 20,
+      "active_red_before": 3,
+      "defense_assignments": 0,
+      "offense_assignments": 0,
+      "contention_count": 0,
+      "neutralized_blue": 0,
+      "neutralized_red": 0,
+      "active_blue_after": 20,
+      "active_red_after": 3,
+      "key_assets_remaining": 6
+    },
+    {
+      "step": 3,
+      "defense_priority_used": 1.35,
+      "offense_priority_used": 1.0,
+      "active_blue_before": 20,
+      "active_red_before": 3,
+      "defense_assignments": 1,
+      "offense_assignments": 1,
+      "contention_count": 0,
+      "neutralized_blue": 1,
+      "neutralized_red": 1,
+      "active_blue_after": 19,
+      "active_red_after": 2,
+      "key_assets_remaining": 5
+    },
+    {
+      "step": 4,
+      "defense_priority_used": 1.35,
+      "offense_priority_used": 1.0,
+      "active_blue_before": 19,
+      "active_red_before": 2,
+      "defense_assignments": 4,
+      "offense_assignments": 0,
+      "contention_count": 0,
+      "neutralized_blue": 4,
+      "neutralized_red": 0,
+      "active_blue_after": 15,
+      "active_red_after": 2,
+      "key_assets_remaining": 5
+    },
+    {
+      "step": 5,
+      "defense_priority_used": 1.35,
+      "offense_priority_used": 1.0,
+      "active_blue_before": 15,
+      "active_red_before": 2,
+      "defense_assignments": 3,
+      "offense_assignments": 0,
+      "contention_count": 0,
+      "neutralized_blue": 3,
+      "neutralized_red": 0,
+      "active_blue_after": 12,
+      "active_red_after": 2,
+      "key_assets_remaining": 5
+    },
+    {
+      "step": 6,
+      "defense_priority_used": 1.35,
+      "offense_priority_used": 1.0,
+      "active_blue_before": 12,
+      "active_red_before": 2,
+      "defense_assignments": 2,
+      "offense_assignments": 0,
+      "contention_count": 1,
+      "neutralized_blue": 2,
+      "neutralized_red": 0,
+      "active_blue_after": 10,
+      "active_red_after": 2,
+      "key_assets_remaining": 2
+    },
+    {
+      "step": 7,
+      "defense_priority_used": 1.35,
+      "offense_priority_used": 1.0,
+      "active_blue_before": 10,
+      "active_red_before": 2,
+      "defense_assignments": 1,
+      "offense_assignments": 0,
+      "contention_count": 1,
+      "neutralized_blue": 1,
+      "neutralized_red": 0,
+      "active_blue_after": 9,
+      "active_red_after": 2,
+      "key_assets_remaining": 2
+    }
+  ],
+  "assignments": [
+    {
+      "step": 1,
+      "mission": "offense",
+      "target": "RNode1",
+      "recon": "R21",
+      "command": "C4",
+      "strikes": [
+        "S4"
+      ],
+      "kill_probability": 0.7686449999999999,
+      "target_value": 900.0,
+      "target_position": [
+        140.0,
+        24.0
+      ]
+    },
+    {
+      "step": 3,
+      "mission": "defense",
+      "target": "B1",
+      "recon": "R21",
+      "command": "C4",
+      "strikes": [
+        "S4"
+      ],
+      "kill_probability": 0.7686449999999999,
+      "target_value": 840.0,
+      "target_position": [
+        140.0,
+        23.0
+      ]
+    },
+    {
+      "step": 3,
+      "mission": "offense",
+      "target": "RNode2",
+      "recon": "R22",
+      "command": "C4",
+      "strikes": [
+        "S7"
+      ],
+      "kill_probability": 0.769405,
+      "target_value": 980.0,
+      "target_position": [
+        141.5,
+        60.0
+      ]
+    },
+    {
+      "step": 4,
+      "mission": "defense",
+      "target": "B2",
+      "recon": "R16",
+      "command": "C4",
+      "strikes": [
+        "S7"
+      ],
+      "kill_probability": 0.786315,
+      "target_value": 830.0,
+      "target_position": [
+        130.0,
+        48.0
+      ]
+    },
+    {
+      "step": 4,
+      "mission": "defense",
+      "target": "B6",
+      "recon": "R1",
+      "command": "C4",
+      "strikes": [
+        "S4"
+      ],
+      "kill_probability": 0.7686449999999999,
+      "target_value": 840.0,
+      "target_position": [
+        130.55999999999995,
+        26.120000000000005
+      ]
+    },
+    {
+      "step": 4,
+      "mission": "defense",
+      "target": "B10",
+      "recon": "R25",
+      "command": "C3",
+      "strikes": [
+        "S8"
+      ],
+      "kill_probability": 0.7780499999999999,
+      "target_value": 770.0,
+      "target_position": [
+        143.03999999999996,
+        137.94000000000005
+      ]
+    },
+    {
+      "step": 4,
+      "mission": "defense",
+      "target": "B11",
+      "recon": "R11",
+      "command": "C2",
+      "strikes": [
+        "S5"
+      ],
+      "kill_probability": 0.760554,
+      "target_value": 840.0,
+      "target_position": [
+        133.12,
+        28.239999999999995
+      ]
+    },
+    {
+      "step": 5,
+      "mission": "defense",
+      "target": "B13",
+      "recon": "R14",
+      "command": "C3",
+      "strikes": [
+        "S8"
+      ],
+      "kill_probability": 0.7866,
+      "target_value": 1020.0,
+      "target_position": [
+        137.00000000000003,
+        90.0
+      ]
+    },
+    {
+      "step": 5,
+      "mission": "defense",
+      "target": "B16",
+      "recon": "R12",
+      "command": "C4",
+      "strikes": [
+        "S6"
+      ],
+      "kill_probability": 0.76076,
+      "target_value": 840.0,
+      "target_position": [
+        122.59999999999995,
+        31.45
+      ]
+    },
+    {
+      "step": 5,
+      "mission": "defense",
+      "target": "B17",
+      "recon": "R17",
+      "command": "C4",
+      "strikes": [
+        "S7"
+      ],
+      "kill_probability": 0.769405,
+      "target_value": 830.0,
+      "target_position": [
+        124.59999999999995,
+        52.54999999999998
+      ]
+    },
+    {
+      "step": 6,
+      "mission": "defense",
+      "target": "B3",
+      "recon": "R14",
+      "command": "C4",
+      "strikes": [
+        "S8"
+      ],
+      "kill_probability": 0.7866,
+      "target_value": 1020.0,
+      "target_position": [
+        122.0,
+        86.0
+      ]
+    },
+    {
+      "step": 6,
+      "mission": "defense",
+      "target": "B7",
+      "recon": "R24",
+      "command": "C1",
+      "strikes": [
+        "S7"
+      ],
+      "kill_probability": 0.77786,
+      "target_value": 830.0,
+      "target_position": [
+        107.83999999999995,
+        47.81999999999999
+      ]
+    },
+    {
+      "step": 7,
+      "mission": "defense",
+      "target": "B8",
+      "recon": "R6",
+      "command": "C4",
+      "strikes": [
+        "S8"
+      ],
+      "kill_probability": 0.79515,
+      "target_value": 1020.0,
+      "target_position": [
+        113.89999999999995,
+        88.0
+      ]
+    }
+  ],
+  "ammo_timeline": [
+    [
+      0,
+      150
+    ],
+    [
+      1,
+      149
+    ],
+    [
+      2,
+      149
+    ],
+    [
+      3,
+      147
+    ],
+    [
+      4,
+      143
+    ],
+    [
+      5,
+      140
+    ],
+    [
+      6,
+      138
+    ],
+    [
+      7,
+      137
+    ]
+  ],
+  "key_timeline": [
+    [
+      0,
+      6
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      7,
+      2
+    ]
+  ]
+}

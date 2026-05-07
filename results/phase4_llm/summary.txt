@@ -1,0 +1,12 @@
+Phase 4 LLM Side-loading Summary
+War scale: 0
+Penetration model: outer_x=178.0, inner_x=88.0, power=1.00
+LLM mode: soft
+Strike efficiency: 8966.7117
+Weapon cost: 2332.0000
+Threat damage: 3526.6000
+Combat effect score: 3108.1117
+Target neutralization rate: 0.5417
+Key assets remaining: 2/6
+LLM calls/adopted/errors: 8/0/8
+LLM avg latency: 6914.466 ms

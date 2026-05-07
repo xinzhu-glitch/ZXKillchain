@@ -1,0 +1,1306 @@
+{
+  "phase": "phase1_static_single_wave",
+  "scenario": {
+    "recon_units": [
+      {
+        "name": "R1",
+        "position": [
+          10.0,
+          20.0
+        ],
+        "detect_range": 105.0,
+        "detect_prob": 0.93,
+        "cost": 520.0,
+        "threat": 0.18,
+        "capacity": 2
+      },
+      {
+        "name": "R2",
+        "position": [
+          12.0,
+          55.0
+        ],
+        "detect_range": 100.0,
+        "detect_prob": 0.91,
+        "cost": 500.0,
+        "threat": 0.2,
+        "capacity": 2
+      },
+      {
+        "name": "R3",
+        "position": [
+          8.0,
+          85.0
+        ],
+        "detect_range": 98.0,
+        "detect_prob": 0.9,
+        "cost": 510.0,
+        "threat": 0.19,
+        "capacity": 2
+      },
+      {
+        "name": "R4",
+        "position": [
+          15.0,
+          115.0
+        ],
+        "detect_range": 110.0,
+        "detect_prob": 0.92,
+        "cost": 530.0,
+        "threat": 0.22,
+        "capacity": 2
+      },
+      {
+        "name": "R5",
+        "position": [
+          12.0,
+          23.0
+        ],
+        "detect_range": 105.0,
+        "detect_prob": 0.93,
+        "cost": 520.0,
+        "threat": 0.18,
+        "capacity": 2
+      },
+      {
+        "name": "R6",
+        "position": [
+          14.0,
+          58.0
+        ],
+        "detect_range": 100.0,
+        "detect_prob": 0.91,
+        "cost": 500.0,
+        "threat": 0.2,
+        "capacity": 2
+      },
+      {
+        "name": "R7",
+        "position": [
+          10.0,
+          88.0
+        ],
+        "detect_range": 98.0,
+        "detect_prob": 0.9,
+        "cost": 510.0,
+        "threat": 0.19,
+        "capacity": 2
+      },
+      {
+        "name": "R8",
+        "position": [
+          17.0,
+          118.0
+        ],
+        "detect_range": 110.0,
+        "detect_prob": 0.92,
+        "cost": 530.0,
+        "threat": 0.22,
+        "capacity": 2
+      },
+      {
+        "name": "R9",
+        "position": [
+          14.0,
+          26.0
+        ],
+        "detect_range": 105.0,
+        "detect_prob": 0.93,
+        "cost": 520.0,
+        "threat": 0.18,
+        "capacity": 2
+      },
+      {
+        "name": "R10",
+        "position": [
+          16.0,
+          61.0
+        ],
+        "detect_range": 100.0,
+        "detect_prob": 0.91,
+        "cost": 500.0,
+        "threat": 0.2,
+        "capacity": 2
+      },
+      {
+        "name": "R11",
+        "position": [
+          12.0,
+          91.0
+        ],
+        "detect_range": 98.0,
+        "detect_prob": 0.9,
+        "cost": 510.0,
+        "threat": 0.19,
+        "capacity": 2
+      },
+      {
+        "name": "R12",
+        "position": [
+          19.0,
+          121.0
+        ],
+        "detect_range": 110.0,
+        "detect_prob": 0.92,
+        "cost": 530.0,
+        "threat": 0.22,
+        "capacity": 2
+      },
+      {
+        "name": "R13",
+        "position": [
+          16.0,
+          29.0
+        ],
+        "detect_range": 105.0,
+        "detect_prob": 0.93,
+        "cost": 520.0,
+        "threat": 0.18,
+        "capacity": 2
+      },
+      {
+        "name": "R14",
+        "position": [
+          18.0,
+          64.0
+        ],
+        "detect_range": 100.0,
+        "detect_prob": 0.91,
+        "cost": 500.0,
+        "threat": 0.2,
+        "capacity": 2
+      },
+      {
+        "name": "R15",
+        "position": [
+          14.0,
+          94.0
+        ],
+        "detect_range": 98.0,
+        "detect_prob": 0.9,
+        "cost": 510.0,
+        "threat": 0.19,
+        "capacity": 2
+      },
+      {
+        "name": "R16",
+        "position": [
+          21.0,
+          124.0
+        ],
+        "detect_range": 110.0,
+        "detect_prob": 0.92,
+        "cost": 530.0,
+        "threat": 0.22,
+        "capacity": 2
+      },
+      {
+        "name": "R17",
+        "position": [
+          18.0,
+          32.0
+        ],
+        "detect_range": 105.0,
+        "detect_prob": 0.93,
+        "cost": 520.0,
+        "threat": 0.18,
+        "capacity": 2
+      },
+      {
+        "name": "R18",
+        "position": [
+          20.0,
+          67.0
+        ],
+        "detect_range": 100.0,
+        "detect_prob": 0.91,
+        "cost": 500.0,
+        "threat": 0.2,
+        "capacity": 2
+      },
+      {
+        "name": "R19",
+        "position": [
+          16.0,
+          97.0
+        ],
+        "detect_range": 98.0,
+        "detect_prob": 0.9,
+        "cost": 510.0,
+        "threat": 0.19,
+        "capacity": 2
+      },
+      {
+        "name": "R20",
+        "position": [
+          23.0,
+          127.0
+        ],
+        "detect_range": 110.0,
+        "detect_prob": 0.92,
+        "cost": 530.0,
+        "threat": 0.22,
+        "capacity": 2
+      },
+      {
+        "name": "R21",
+        "position": [
+          20.0,
+          35.0
+        ],
+        "detect_range": 105.0,
+        "detect_prob": 0.93,
+        "cost": 520.0,
+        "threat": 0.18,
+        "capacity": 2
+      },
+      {
+        "name": "R22",
+        "position": [
+          22.0,
+          70.0
+        ],
+        "detect_range": 100.0,
+        "detect_prob": 0.91,
+        "cost": 500.0,
+        "threat": 0.2,
+        "capacity": 2
+      },
+      {
+        "name": "R23",
+        "position": [
+          18.0,
+          100.0
+        ],
+        "detect_range": 98.0,
+        "detect_prob": 0.9,
+        "cost": 510.0,
+        "threat": 0.19,
+        "capacity": 2
+      },
+      {
+        "name": "R24",
+        "position": [
+          25.0,
+          130.0
+        ],
+        "detect_range": 110.0,
+        "detect_prob": 0.92,
+        "cost": 530.0,
+        "threat": 0.22,
+        "capacity": 2
+      },
+      {
+        "name": "R25",
+        "position": [
+          22.0,
+          38.0
+        ],
+        "detect_range": 105.0,
+        "detect_prob": 0.93,
+        "cost": 520.0,
+        "threat": 0.18,
+        "capacity": 2
+      }
+    ],
+    "command_units": [
+      {
+        "name": "C1",
+        "position": [
+          35.0,
+          35.0
+        ],
+        "command_range": 95.0,
+        "command_prob": 0.95,
+        "cost": 860.0,
+        "threat": 0.26,
+        "capacity": 3
+      },
+      {
+        "name": "C2",
+        "position": [
+          38.0,
+          95.0
+        ],
+        "command_range": 95.0,
+        "command_prob": 0.94,
+        "cost": 840.0,
+        "threat": 0.24,
+        "capacity": 3
+      },
+      {
+        "name": "C3",
+        "position": [
+          37.0,
+          38.0
+        ],
+        "command_range": 95.0,
+        "command_prob": 0.95,
+        "cost": 860.0,
+        "threat": 0.26,
+        "capacity": 3
+      },
+      {
+        "name": "C4",
+        "position": [
+          40.0,
+          98.0
+        ],
+        "command_range": 95.0,
+        "command_prob": 0.94,
+        "cost": 840.0,
+        "threat": 0.24,
+        "capacity": 3
+      }
+    ],
+    "strike_units": [
+      {
+        "name": "S1",
+        "position": [
+          58.0,
+          18.0
+        ],
+        "strike_range": 75.0,
+        "hit_prob": 0.79,
+        "ammo_cost": 150.0
+      },
+      {
+        "name": "S2",
+        "position": [
+          60.0,
+          35.0
+        ],
+        "strike_range": 80.0,
+        "hit_prob": 0.83,
+        "ammo_cost": 165.0
+      },
+      {
+        "name": "S3",
+        "position": [
+          62.0,
+          52.0
+        ],
+        "strike_range": 78.0,
+        "hit_prob": 0.81,
+        "ammo_cost": 160.0
+      },
+      {
+        "name": "S4",
+        "position": [
+          64.0,
+          75.0
+        ],
+        "strike_range": 82.0,
+        "hit_prob": 0.84,
+        "ammo_cost": 170.0
+      },
+      {
+        "name": "S5",
+        "position": [
+          63.0,
+          95.0
+        ],
+        "strike_range": 80.0,
+        "hit_prob": 0.82,
+        "ammo_cost": 168.0
+      },
+      {
+        "name": "S6",
+        "position": [
+          59.0,
+          118.0
+        ],
+        "strike_range": 85.0,
+        "hit_prob": 0.86,
+        "ammo_cost": 175.0
+      },
+      {
+        "name": "S7",
+        "position": [
+          59.5,
+          20.5
+        ],
+        "strike_range": 75.0,
+        "hit_prob": 0.79,
+        "ammo_cost": 150.0
+      },
+      {
+        "name": "S8",
+        "position": [
+          61.5,
+          37.5
+        ],
+        "strike_range": 80.0,
+        "hit_prob": 0.83,
+        "ammo_cost": 165.0
+      },
+      {
+        "name": "S9",
+        "position": [
+          63.5,
+          54.5
+        ],
+        "strike_range": 78.0,
+        "hit_prob": 0.81,
+        "ammo_cost": 160.0
+      },
+      {
+        "name": "S10",
+        "position": [
+          65.5,
+          77.5
+        ],
+        "strike_range": 82.0,
+        "hit_prob": 0.84,
+        "ammo_cost": 170.0
+      },
+      {
+        "name": "S11",
+        "position": [
+          64.5,
+          97.5
+        ],
+        "strike_range": 80.0,
+        "hit_prob": 0.82,
+        "ammo_cost": 168.0
+      },
+      {
+        "name": "S12",
+        "position": [
+          60.5,
+          120.5
+        ],
+        "strike_range": 85.0,
+        "hit_prob": 0.86,
+        "ammo_cost": 175.0
+      },
+      {
+        "name": "S13",
+        "position": [
+          61.0,
+          23.0
+        ],
+        "strike_range": 75.0,
+        "hit_prob": 0.79,
+        "ammo_cost": 150.0
+      },
+      {
+        "name": "S14",
+        "position": [
+          63.0,
+          40.0
+        ],
+        "strike_range": 80.0,
+        "hit_prob": 0.83,
+        "ammo_cost": 165.0
+      },
+      {
+        "name": "S15",
+        "position": [
+          65.0,
+          57.0
+        ],
+        "strike_range": 78.0,
+        "hit_prob": 0.81,
+        "ammo_cost": 160.0
+      },
+      {
+        "name": "S16",
+        "position": [
+          67.0,
+          80.0
+        ],
+        "strike_range": 82.0,
+        "hit_prob": 0.84,
+        "ammo_cost": 170.0
+      },
+      {
+        "name": "S17",
+        "position": [
+          66.0,
+          100.0
+        ],
+        "strike_range": 80.0,
+        "hit_prob": 0.82,
+        "ammo_cost": 168.0
+      },
+      {
+        "name": "S18",
+        "position": [
+          62.0,
+          123.0
+        ],
+        "strike_range": 85.0,
+        "hit_prob": 0.86,
+        "ammo_cost": 175.0
+      },
+      {
+        "name": "S19",
+        "position": [
+          62.5,
+          25.5
+        ],
+        "strike_range": 75.0,
+        "hit_prob": 0.79,
+        "ammo_cost": 150.0
+      },
+      {
+        "name": "S20",
+        "position": [
+          64.5,
+          42.5
+        ],
+        "strike_range": 80.0,
+        "hit_prob": 0.83,
+        "ammo_cost": 165.0
+      },
+      {
+        "name": "S21",
+        "position": [
+          66.5,
+          59.5
+        ],
+        "strike_range": 78.0,
+        "hit_prob": 0.81,
+        "ammo_cost": 160.0
+      },
+      {
+        "name": "S22",
+        "position": [
+          68.5,
+          82.5
+        ],
+        "strike_range": 82.0,
+        "hit_prob": 0.84,
+        "ammo_cost": 170.0
+      },
+      {
+        "name": "S23",
+        "position": [
+          67.5,
+          102.5
+        ],
+        "strike_range": 80.0,
+        "hit_prob": 0.82,
+        "ammo_cost": 168.0
+      },
+      {
+        "name": "S24",
+        "position": [
+          63.5,
+          125.5
+        ],
+        "strike_range": 85.0,
+        "hit_prob": 0.86,
+        "ammo_cost": 175.0
+      },
+      {
+        "name": "S25",
+        "position": [
+          64.0,
+          28.0
+        ],
+        "strike_range": 75.0,
+        "hit_prob": 0.79,
+        "ammo_cost": 150.0
+      },
+      {
+        "name": "S26",
+        "position": [
+          66.0,
+          45.0
+        ],
+        "strike_range": 80.0,
+        "hit_prob": 0.83,
+        "ammo_cost": 165.0
+      },
+      {
+        "name": "S27",
+        "position": [
+          68.0,
+          62.0
+        ],
+        "strike_range": 78.0,
+        "hit_prob": 0.81,
+        "ammo_cost": 160.0
+      },
+      {
+        "name": "S28",
+        "position": [
+          70.0,
+          85.0
+        ],
+        "strike_range": 82.0,
+        "hit_prob": 0.84,
+        "ammo_cost": 170.0
+      },
+      {
+        "name": "S29",
+        "position": [
+          69.0,
+          105.0
+        ],
+        "strike_range": 80.0,
+        "hit_prob": 0.82,
+        "ammo_cost": 168.0
+      },
+      {
+        "name": "S30",
+        "position": [
+          65.0,
+          128.0
+        ],
+        "strike_range": 85.0,
+        "hit_prob": 0.86,
+        "ammo_cost": 175.0
+      }
+    ],
+    "targets": [
+      {
+        "name": "T1",
+        "position": [
+          92.0,
+          20.0
+        ],
+        "value": 820.0,
+        "damage_threshold": 0.58,
+        "speed": 4.0,
+        "heading": "west"
+      },
+      {
+        "name": "T2",
+        "position": [
+          95.0,
+          46.0
+        ],
+        "value": 760.0,
+        "damage_threshold": 0.55,
+        "speed": 3.0,
+        "heading": "west"
+      },
+      {
+        "name": "T3",
+        "position": [
+          90.0,
+          78.0
+        ],
+        "value": 800.0,
+        "damage_threshold": 0.57,
+        "speed": 2.0,
+        "heading": "west"
+      },
+      {
+        "name": "T4",
+        "position": [
+          96.0,
+          108.0
+        ],
+        "value": 780.0,
+        "damage_threshold": 0.56,
+        "speed": 3.5,
+        "heading": "west"
+      },
+      {
+        "name": "T5",
+        "position": [
+          96.0,
+          22.0
+        ],
+        "value": 820.0,
+        "damage_threshold": 0.58,
+        "speed": 4.0,
+        "heading": "west"
+      },
+      {
+        "name": "T6",
+        "position": [
+          99.0,
+          48.0
+        ],
+        "value": 760.0,
+        "damage_threshold": 0.55,
+        "speed": 3.0,
+        "heading": "west"
+      },
+      {
+        "name": "T7",
+        "position": [
+          94.0,
+          80.0
+        ],
+        "value": 800.0,
+        "damage_threshold": 0.57,
+        "speed": 2.0,
+        "heading": "west"
+      },
+      {
+        "name": "T8",
+        "position": [
+          100.0,
+          110.0
+        ],
+        "value": 780.0,
+        "damage_threshold": 0.56,
+        "speed": 3.5,
+        "heading": "west"
+      },
+      {
+        "name": "T9",
+        "position": [
+          100.0,
+          24.0
+        ],
+        "value": 820.0,
+        "damage_threshold": 0.58,
+        "speed": 4.0,
+        "heading": "west"
+      },
+      {
+        "name": "T10",
+        "position": [
+          103.0,
+          50.0
+        ],
+        "value": 760.0,
+        "damage_threshold": 0.55,
+        "speed": 3.0,
+        "heading": "west"
+      },
+      {
+        "name": "T11",
+        "position": [
+          98.0,
+          82.0
+        ],
+        "value": 800.0,
+        "damage_threshold": 0.57,
+        "speed": 2.0,
+        "heading": "west"
+      },
+      {
+        "name": "T12",
+        "position": [
+          104.0,
+          112.0
+        ],
+        "value": 780.0,
+        "damage_threshold": 0.56,
+        "speed": 3.5,
+        "heading": "west"
+      },
+      {
+        "name": "T13",
+        "position": [
+          104.0,
+          26.0
+        ],
+        "value": 820.0,
+        "damage_threshold": 0.58,
+        "speed": 4.0,
+        "heading": "west"
+      },
+      {
+        "name": "T14",
+        "position": [
+          107.0,
+          52.0
+        ],
+        "value": 760.0,
+        "damage_threshold": 0.55,
+        "speed": 3.0,
+        "heading": "west"
+      },
+      {
+        "name": "T15",
+        "position": [
+          102.0,
+          84.0
+        ],
+        "value": 800.0,
+        "damage_threshold": 0.57,
+        "speed": 2.0,
+        "heading": "west"
+      },
+      {
+        "name": "T16",
+        "position": [
+          108.0,
+          114.0
+        ],
+        "value": 780.0,
+        "damage_threshold": 0.56,
+        "speed": 3.5,
+        "heading": "west"
+      },
+      {
+        "name": "T17",
+        "position": [
+          108.0,
+          28.0
+        ],
+        "value": 820.0,
+        "damage_threshold": 0.58,
+        "speed": 4.0,
+        "heading": "west"
+      },
+      {
+        "name": "T18",
+        "position": [
+          111.0,
+          54.0
+        ],
+        "value": 760.0,
+        "damage_threshold": 0.55,
+        "speed": 3.0,
+        "heading": "west"
+      },
+      {
+        "name": "T19",
+        "position": [
+          106.0,
+          86.0
+        ],
+        "value": 800.0,
+        "damage_threshold": 0.57,
+        "speed": 2.0,
+        "heading": "west"
+      },
+      {
+        "name": "T20",
+        "position": [
+          112.0,
+          116.0
+        ],
+        "value": 780.0,
+        "damage_threshold": 0.56,
+        "speed": 3.5,
+        "heading": "west"
+      }
+    ],
+    "recon_command_links": [
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "command_strike_links": [
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    ]
+  },
+  "assignments": [
+    {
+      "target": "T1",
+      "recon": "R1",
+      "command": "C3",
+      "strikes": [
+        "S10"
+      ],
+      "kill_probability": 0.7421399999999999,
+      "target_value": 820.0,
+      "objective_contribution": 608.5547999999999
+    },
+    {
+      "target": "T5",
+      "recon": "R25",
+      "command": "C3",
+      "strikes": [
+        "S4"
+      ],
+      "kill_probability": 0.7421399999999999,
+      "target_value": 820.0,
+      "objective_contribution": 608.5547999999999
+    },
+    {
+      "target": "T9",
+      "recon": "R5",
+      "command": "C1",
+      "strikes": [
+        "S28"
+      ],
+      "kill_probability": 0.7421399999999999,
+      "target_value": 820.0,
+      "objective_contribution": 608.5547999999999
+    },
+    {
+      "target": "T13",
+      "recon": "R17",
+      "command": "C1",
+      "strikes": [
+        "S20"
+      ],
+      "kill_probability": 0.7333049999999999,
+      "target_value": 820.0,
+      "objective_contribution": 601.3100999999999
+    },
+    {
+      "target": "T17",
+      "recon": "R5",
+      "command": "C3",
+      "strikes": [
+        "S8"
+      ],
+      "kill_probability": 0.7333049999999999,
+      "target_value": 820.0,
+      "objective_contribution": 601.3100999999999
+    },
+    {
+      "target": "T3",
+      "recon": "R17",
+      "command": "C2",
+      "strikes": [
+        "S12"
+      ],
+      "kill_probability": 0.7518119999999999,
+      "target_value": 800.0,
+      "objective_contribution": 601.4495999999999
+    },
+    {
+      "target": "T7",
+      "recon": "R13",
+      "command": "C1",
+      "strikes": [
+        "S18"
+      ],
+      "kill_probability": 0.75981,
+      "target_value": 800.0,
+      "objective_contribution": 607.848
+    },
+    {
+      "target": "T11",
+      "recon": "R21",
+      "command": "C2",
+      "strikes": [
+        "S6"
+      ],
+      "kill_probability": 0.7518119999999999,
+      "target_value": 800.0,
+      "objective_contribution": 601.4495999999999
+    },
+    {
+      "target": "T15",
+      "recon": "R16",
+      "command": "C4",
+      "strikes": [
+        "S16"
+      ],
+      "kill_probability": 0.726432,
+      "target_value": 800.0,
+      "objective_contribution": 581.1456
+    },
+    {
+      "target": "T19",
+      "recon": "R21",
+      "command": "C2",
+      "strikes": [
+        "S30"
+      ],
+      "kill_probability": 0.7518119999999999,
+      "target_value": 800.0,
+      "objective_contribution": 601.4495999999999
+    },
+    {
+      "target": "T4",
+      "recon": "R16",
+      "command": "C4",
+      "strikes": [
+        "S22"
+      ],
+      "kill_probability": 0.726432,
+      "target_value": 780.0,
+      "objective_contribution": 566.61696
+    },
+    {
+      "target": "T8",
+      "recon": "R24",
+      "command": "C4",
+      "strikes": [
+        "S3"
+      ],
+      "kill_probability": 0.7004880000000001,
+      "target_value": 780.0,
+      "objective_contribution": 546.3806400000001
+    }
+  ],
+  "metrics": {
+    "strike_efficiency": 7134.6246,
+    "weapon_cost": 2040.0,
+    "threat_damage": 1645.2,
+    "targets_assigned": 12,
+    "targets_total": 20,
+    "coverage_ratio": 0.6,
+    "warning": "MO-FWA \u672a\u627e\u5230\u8986\u76d6\u5168\u90e8\u76ee\u6807\u7684\u53ef\u884c\u95ed\u5408\u6740\u4f24\u94fe\u65b9\u6848"
+  }
+}

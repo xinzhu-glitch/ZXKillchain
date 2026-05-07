@@ -1,0 +1,23 @@
+Phase 3 Multi-Wave Defense Summary
+Algorithm: BGWO
+Strike efficiency: 27522.5037
+Weapon cost: 7451.0000
+Threat damage: 10446.2000
+Combat effect score: 9625.3037
+Resource efficiency: 1.5378
+Target coverage ratio: 0.4200
+Target neutralization rate: 0.4200
+Avg kill probability: 0.7628 (std=0.0129)
+Avg strikes/assignment: 1.0000
+Assignments/step: 1.4000
+Waves total: 5
+Targets neutralized: 42/100
+Assignments total: 42
+State validation: enabled=False, hard=0, soft=0
+
+Wave details:
+wave=1 intensity=1.000 neutralized=11/20 remaining=9 recon_active_end=25 command_active_end=4 ammo_end=109
+wave=2 intensity=1.000 neutralized=11/20 remaining=9 recon_active_end=25 command_active_end=4 ammo_end=98
+wave=3 intensity=1.000 neutralized=8/20 remaining=12 recon_active_end=24 command_active_end=4 ammo_end=90
+wave=4 intensity=1.000 neutralized=5/20 remaining=15 recon_active_end=24 command_active_end=4 ammo_end=85
+wave=5 intensity=1.000 neutralized=7/20 remaining=13 recon_active_end=24 command_active_end=4 ammo_end=78

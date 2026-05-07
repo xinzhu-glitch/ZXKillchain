@@ -1,0 +1,1430 @@
+{
+  "scenario": "phase4_baseline_vs_llm_soft",
+  "trials": 4,
+  "seed_base": 2026,
+  "baseline": {
+    "mean": {
+      "assignments_per_step": 4.3333,
+      "assignments_total": 52.0,
+      "avg_kill_probability": 0.77665,
+      "avg_strikes_per_assignment": 1.0,
+      "blue_remaining": 44.0,
+      "blue_targets_total": 80.0,
+      "combat_effect_score": 14922.497674999999,
+      "contention_total": 18.0,
+      "defense_assignments": 36.0,
+      "defense_efficiency": 26009.5036,
+      "key_assets_initial": 20.0,
+      "key_assets_remaining": 0.0,
+      "kill_probability_std": 0.013325,
+      "neutralized_blue": 36.0,
+      "neutralized_red": 16.0,
+      "offense_assignments": 16.0,
+      "offense_efficiency": 11678.394075,
+      "red_remaining": 9.0,
+      "red_targets_total": 25.0,
+      "resource_efficiency": 1.655575,
+      "steps_total": 12.0,
+      "strike_efficiency": 37687.897675,
+      "target_coverage_ratio": 0.4952,
+      "target_neutralization_rate": 0.4952,
+      "threat_damage": 13425.4,
+      "threat_damage_unique": 5198.849999999999,
+      "weapon_cost": 9340.0,
+      "weapon_cost_unique": 1788.0
+    },
+    "std": {
+      "assignments_per_step": 0.0,
+      "assignments_total": 0.0,
+      "avg_kill_probability": 0.000618465843842628,
+      "avg_strikes_per_assignment": 0.0,
+      "blue_remaining": 0.0,
+      "blue_targets_total": 0.0,
+      "combat_effect_score": 150.85129250741258,
+      "contention_total": 0.0,
+      "defense_assignments": 0.0,
+      "defense_efficiency": 12.893966060138277,
+      "key_assets_initial": 0.0,
+      "key_assets_remaining": 0.0,
+      "kill_probability_std": 0.00017853571071357101,
+      "neutralized_blue": 0.0,
+      "neutralized_red": 0.0,
+      "offense_assignments": 0.0,
+      "offense_efficiency": 21.560579484022842,
+      "red_remaining": 0.0,
+      "red_targets_total": 0.0,
+      "resource_efficiency": 0.01119182179093293,
+      "steps_total": 0.0,
+      "strike_efficiency": 30.506973484055237,
+      "target_coverage_ratio": 0.0,
+      "target_neutralization_rate": 0.0,
+      "threat_damage": 158.29003443047216,
+      "threat_damage_unique": 52.92907990887437,
+      "weapon_cost": 0.0,
+      "weapon_cost_unique": 0.0
+    }
+  },
+  "llm": {
+    "mean": {
+      "assignments_per_step": 4.3333,
+      "assignments_total": 52.0,
+      "avg_kill_probability": 0.77665,
+      "avg_strikes_per_assignment": 1.0,
+      "blue_remaining": 44.0,
+      "blue_targets_total": 80.0,
+      "combat_effect_score": 14922.497674999999,
+      "contention_total": 18.0,
+      "defense_assignments": 36.0,
+      "defense_efficiency": 26009.5036,
+      "key_assets_initial": 20.0,
+      "key_assets_remaining": 0.0,
+      "kill_probability_std": 0.013325,
+      "neutralized_blue": 36.0,
+      "neutralized_red": 16.0,
+      "offense_assignments": 16.0,
+      "offense_efficiency": 11678.394075,
+      "red_remaining": 9.0,
+      "red_targets_total": 25.0,
+      "resource_efficiency": 1.655575,
+      "steps_total": 12.0,
+      "strike_efficiency": 37687.897675,
+      "target_coverage_ratio": 0.4952,
+      "target_neutralization_rate": 0.4952,
+      "threat_damage": 13425.4,
+      "threat_damage_unique": 5198.849999999999,
+      "weapon_cost": 9340.0,
+      "weapon_cost_unique": 1788.0
+    },
+    "std": {
+      "assignments_per_step": 0.0,
+      "assignments_total": 0.0,
+      "avg_kill_probability": 0.000618465843842628,
+      "avg_strikes_per_assignment": 0.0,
+      "blue_remaining": 0.0,
+      "blue_targets_total": 0.0,
+      "combat_effect_score": 150.85129250741258,
+      "contention_total": 0.0,
+      "defense_assignments": 0.0,
+      "defense_efficiency": 12.893966060138277,
+      "key_assets_initial": 0.0,
+      "key_assets_remaining": 0.0,
+      "kill_probability_std": 0.00017853571071357101,
+      "neutralized_blue": 0.0,
+      "neutralized_red": 0.0,
+      "offense_assignments": 0.0,
+      "offense_efficiency": 21.560579484022842,
+      "red_remaining": 0.0,
+      "red_targets_total": 0.0,
+      "resource_efficiency": 0.01119182179093293,
+      "steps_total": 0.0,
+      "strike_efficiency": 30.506973484055237,
+      "target_coverage_ratio": 0.0,
+      "target_neutralization_rate": 0.0,
+      "threat_damage": 158.29003443047216,
+      "threat_damage_unique": 52.92907990887437,
+      "weapon_cost": 0.0,
+      "weapon_cost_unique": 0.0
+    }
+  },
+  "paired_delta": {
+    "assignments_per_step": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "assignments_total": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "avg_kill_probability": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "avg_strikes_per_assignment": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "blue_remaining": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "blue_targets_total": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "combat_effect_score": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "contention_total": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "defense_assignments": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "defense_efficiency": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "key_assets_initial": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "key_assets_remaining": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "kill_probability_std": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "neutralized_blue": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "neutralized_red": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "offense_assignments": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "offense_efficiency": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "red_remaining": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "red_targets_total": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "resource_efficiency": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "steps_total": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "strike_efficiency": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "target_coverage_ratio": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "target_neutralization_rate": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "threat_damage": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "threat_damage_unique": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "weapon_cost": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    },
+    "weapon_cost_unique": {
+      "delta_mean": 0.0,
+      "delta_std": 0.0,
+      "delta_median": 0.0,
+      "win_rate": 0.0,
+      "tie_rate": 1.0
+    }
+  },
+  "composite_win_rate": 0.0,
+  "trial_records": [
+    {
+      "trial_index": 0,
+      "seed": 2026,
+      "baseline": {
+        "seed": 2026,
+        "metrics": {
+          "steps_total": 12,
+          "blue_targets_total": 80,
+          "red_targets_total": 25,
+          "neutralized_blue": 36,
+          "neutralized_red": 16,
+          "blue_remaining": 44,
+          "red_remaining": 9,
+          "key_assets_initial": 20,
+          "key_assets_remaining": 0,
+          "assignments_total": 52,
+          "contention_total": 18,
+          "strike_efficiency": 37665.7764,
+          "weapon_cost": 9340.0,
+          "threat_damage": 13569.1,
+          "weapon_cost_unique": 1788.0,
+          "threat_damage_unique": 5253.0,
+          "target_coverage_ratio": 0.4952,
+          "avg_kill_probability": 0.7762,
+          "kill_probability_std": 0.0135,
+          "avg_strikes_per_assignment": 1.0,
+          "assignments_per_step": 4.3333,
+          "resource_efficiency": 1.6441,
+          "combat_effect_score": 14756.6764,
+          "target_neutralization_rate": 0.4952,
+          "defense_assignments": 36.0,
+          "defense_efficiency": 26013.2702,
+          "offense_assignments": 16.0,
+          "offense_efficiency": 11652.5062
+        },
+        "steps": 12,
+        "assignments": 52,
+        "ammo_timeline": [
+          [
+            0,
+            954
+          ],
+          [
+            1,
+            952
+          ],
+          [
+            2,
+            950
+          ],
+          [
+            3,
+            943
+          ],
+          [
+            4,
+            934
+          ],
+          [
+            5,
+            927
+          ],
+          [
+            6,
+            921
+          ],
+          [
+            7,
+            917
+          ],
+          [
+            8,
+            915
+          ],
+          [
+            9,
+            912
+          ],
+          [
+            10,
+            910
+          ],
+          [
+            11,
+            908
+          ]
+        ],
+        "key_timeline": [
+          [
+            0,
+            15
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ]
+      },
+      "llm": {
+        "seed": 2026,
+        "metrics": {
+          "steps_total": 12,
+          "blue_targets_total": 80,
+          "red_targets_total": 25,
+          "neutralized_blue": 36,
+          "neutralized_red": 16,
+          "blue_remaining": 44,
+          "red_remaining": 9,
+          "key_assets_initial": 20,
+          "key_assets_remaining": 0,
+          "assignments_total": 52,
+          "contention_total": 18,
+          "strike_efficiency": 37665.7764,
+          "weapon_cost": 9340.0,
+          "threat_damage": 13569.1,
+          "weapon_cost_unique": 1788.0,
+          "threat_damage_unique": 5253.0,
+          "target_coverage_ratio": 0.4952,
+          "avg_kill_probability": 0.7762,
+          "kill_probability_std": 0.0135,
+          "avg_strikes_per_assignment": 1.0,
+          "assignments_per_step": 4.3333,
+          "resource_efficiency": 1.6441,
+          "combat_effect_score": 14756.6764,
+          "target_neutralization_rate": 0.4952,
+          "defense_assignments": 36.0,
+          "defense_efficiency": 26013.2702,
+          "offense_assignments": 16.0,
+          "offense_efficiency": 11652.5062
+        },
+        "steps": 12,
+        "assignments": 52,
+        "llm_adopted_steps": 0,
+        "ammo_timeline": [
+          [
+            0,
+            954
+          ],
+          [
+            1,
+            952
+          ],
+          [
+            2,
+            950
+          ],
+          [
+            3,
+            943
+          ],
+          [
+            4,
+            934
+          ],
+          [
+            5,
+            927
+          ],
+          [
+            6,
+            921
+          ],
+          [
+            7,
+            917
+          ],
+          [
+            8,
+            915
+          ],
+          [
+            9,
+            912
+          ],
+          [
+            10,
+            910
+          ],
+          [
+            11,
+            908
+          ]
+        ],
+        "key_timeline": [
+          [
+            0,
+            15
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "trial_index": 1,
+      "seed": 2027,
+      "baseline": {
+        "seed": 2027,
+        "metrics": {
+          "steps_total": 12,
+          "blue_targets_total": 80,
+          "red_targets_total": 25,
+          "neutralized_blue": 36,
+          "neutralized_red": 16,
+          "blue_remaining": 44,
+          "red_remaining": 9,
+          "key_assets_initial": 20,
+          "key_assets_remaining": 0,
+          "assignments_total": 52,
+          "contention_total": 18,
+          "strike_efficiency": 37739.447,
+          "weapon_cost": 9340.0,
+          "threat_damage": 13564.6,
+          "weapon_cost_unique": 1788.0,
+          "threat_damage_unique": 5180.8,
+          "target_coverage_ratio": 0.4952,
+          "avg_kill_probability": 0.7777,
+          "kill_probability_std": 0.0135,
+          "avg_strikes_per_assignment": 1.0,
+          "assignments_per_step": 4.3333,
+          "resource_efficiency": 1.6477,
+          "combat_effect_score": 14834.847,
+          "target_neutralization_rate": 0.4952,
+          "defense_assignments": 36.0,
+          "defense_efficiency": 26029.0022,
+          "offense_assignments": 16.0,
+          "offense_efficiency": 11710.4448
+        },
+        "steps": 12,
+        "assignments": 52,
+        "ammo_timeline": [
+          [
+            0,
+            954
+          ],
+          [
+            1,
+            952
+          ],
+          [
+            2,
+            950
+          ],
+          [
+            3,
+            943
+          ],
+          [
+            4,
+            934
+          ],
+          [
+            5,
+            927
+          ],
+          [
+            6,
+            921
+          ],
+          [
+            7,
+            917
+          ],
+          [
+            8,
+            915
+          ],
+          [
+            9,
+            912
+          ],
+          [
+            10,
+            910
+          ],
+          [
+            11,
+            908
+          ]
+        ],
+        "key_timeline": [
+          [
+            0,
+            16
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ]
+      },
+      "llm": {
+        "seed": 2027,
+        "metrics": {
+          "steps_total": 12,
+          "blue_targets_total": 80,
+          "red_targets_total": 25,
+          "neutralized_blue": 36,
+          "neutralized_red": 16,
+          "blue_remaining": 44,
+          "red_remaining": 9,
+          "key_assets_initial": 20,
+          "key_assets_remaining": 0,
+          "assignments_total": 52,
+          "contention_total": 18,
+          "strike_efficiency": 37739.447,
+          "weapon_cost": 9340.0,
+          "threat_damage": 13564.6,
+          "weapon_cost_unique": 1788.0,
+          "threat_damage_unique": 5180.8,
+          "target_coverage_ratio": 0.4952,
+          "avg_kill_probability": 0.7777,
+          "kill_probability_std": 0.0135,
+          "avg_strikes_per_assignment": 1.0,
+          "assignments_per_step": 4.3333,
+          "resource_efficiency": 1.6477,
+          "combat_effect_score": 14834.847,
+          "target_neutralization_rate": 0.4952,
+          "defense_assignments": 36.0,
+          "defense_efficiency": 26029.0022,
+          "offense_assignments": 16.0,
+          "offense_efficiency": 11710.4448
+        },
+        "steps": 12,
+        "assignments": 52,
+        "llm_adopted_steps": 0,
+        "ammo_timeline": [
+          [
+            0,
+            954
+          ],
+          [
+            1,
+            952
+          ],
+          [
+            2,
+            950
+          ],
+          [
+            3,
+            943
+          ],
+          [
+            4,
+            934
+          ],
+          [
+            5,
+            927
+          ],
+          [
+            6,
+            921
+          ],
+          [
+            7,
+            917
+          ],
+          [
+            8,
+            915
+          ],
+          [
+            9,
+            912
+          ],
+          [
+            10,
+            910
+          ],
+          [
+            11,
+            908
+          ]
+        ],
+        "key_timeline": [
+          [
+            0,
+            16
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "trial_index": 2,
+      "seed": 2028,
+      "baseline": {
+        "seed": 2028,
+        "metrics": {
+          "steps_total": 12,
+          "blue_targets_total": 80,
+          "red_targets_total": 25,
+          "neutralized_blue": 36,
+          "neutralized_red": 16,
+          "blue_remaining": 44,
+          "red_remaining": 9,
+          "key_assets_initial": 20,
+          "key_assets_remaining": 0,
+          "assignments_total": 52,
+          "contention_total": 18,
+          "strike_efficiency": 37664.7275,
+          "weapon_cost": 9340.0,
+          "threat_damage": 13384.4,
+          "weapon_cost_unique": 1788.0,
+          "threat_damage_unique": 5120.4,
+          "target_coverage_ratio": 0.4952,
+          "avg_kill_probability": 0.7762,
+          "kill_probability_std": 0.0131,
+          "avg_strikes_per_assignment": 1.0,
+          "assignments_per_step": 4.3333,
+          "resource_efficiency": 1.6575,
+          "combat_effect_score": 14940.3275,
+          "target_neutralization_rate": 0.4952,
+          "defense_assignments": 36.0,
+          "defense_efficiency": 25997.871,
+          "offense_assignments": 16.0,
+          "offense_efficiency": 11666.8565
+        },
+        "steps": 12,
+        "assignments": 52,
+        "ammo_timeline": [
+          [
+            0,
+            954
+          ],
+          [
+            1,
+            952
+          ],
+          [
+            2,
+            950
+          ],
+          [
+            3,
+            943
+          ],
+          [
+            4,
+            934
+          ],
+          [
+            5,
+            927
+          ],
+          [
+            6,
+            921
+          ],
+          [
+            7,
+            917
+          ],
+          [
+            8,
+            915
+          ],
+          [
+            9,
+            912
+          ],
+          [
+            10,
+            910
+          ],
+          [
+            11,
+            908
+          ]
+        ],
+        "key_timeline": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ]
+      },
+      "llm": {
+        "seed": 2028,
+        "metrics": {
+          "steps_total": 12,
+          "blue_targets_total": 80,
+          "red_targets_total": 25,
+          "neutralized_blue": 36,
+          "neutralized_red": 16,
+          "blue_remaining": 44,
+          "red_remaining": 9,
+          "key_assets_initial": 20,
+          "key_assets_remaining": 0,
+          "assignments_total": 52,
+          "contention_total": 18,
+          "strike_efficiency": 37664.7275,
+          "weapon_cost": 9340.0,
+          "threat_damage": 13384.4,
+          "weapon_cost_unique": 1788.0,
+          "threat_damage_unique": 5120.4,
+          "target_coverage_ratio": 0.4952,
+          "avg_kill_probability": 0.7762,
+          "kill_probability_std": 0.0131,
+          "avg_strikes_per_assignment": 1.0,
+          "assignments_per_step": 4.3333,
+          "resource_efficiency": 1.6575,
+          "combat_effect_score": 14940.3275,
+          "target_neutralization_rate": 0.4952,
+          "defense_assignments": 36.0,
+          "defense_efficiency": 25997.871,
+          "offense_assignments": 16.0,
+          "offense_efficiency": 11666.8565
+        },
+        "steps": 12,
+        "assignments": 52,
+        "llm_adopted_steps": 0,
+        "ammo_timeline": [
+          [
+            0,
+            954
+          ],
+          [
+            1,
+            952
+          ],
+          [
+            2,
+            950
+          ],
+          [
+            3,
+            943
+          ],
+          [
+            4,
+            934
+          ],
+          [
+            5,
+            927
+          ],
+          [
+            6,
+            921
+          ],
+          [
+            7,
+            917
+          ],
+          [
+            8,
+            915
+          ],
+          [
+            9,
+            912
+          ],
+          [
+            10,
+            910
+          ],
+          [
+            11,
+            908
+          ]
+        ],
+        "key_timeline": [
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "trial_index": 3,
+      "seed": 2029,
+      "baseline": {
+        "seed": 2029,
+        "metrics": {
+          "steps_total": 12,
+          "blue_targets_total": 80,
+          "red_targets_total": 25,
+          "neutralized_blue": 36,
+          "neutralized_red": 16,
+          "blue_remaining": 44,
+          "red_remaining": 9,
+          "key_assets_initial": 20,
+          "key_assets_remaining": 0,
+          "assignments_total": 52,
+          "contention_total": 18,
+          "strike_efficiency": 37681.6398,
+          "weapon_cost": 9340.0,
+          "threat_damage": 13183.5,
+          "weapon_cost_unique": 1788.0,
+          "threat_damage_unique": 5241.2,
+          "target_coverage_ratio": 0.4952,
+          "avg_kill_probability": 0.7765,
+          "kill_probability_std": 0.0132,
+          "avg_strikes_per_assignment": 1.0,
+          "assignments_per_step": 4.3333,
+          "resource_efficiency": 1.673,
+          "combat_effect_score": 15158.1398,
+          "target_neutralization_rate": 0.4952,
+          "defense_assignments": 36.0,
+          "defense_efficiency": 25997.871,
+          "offense_assignments": 16.0,
+          "offense_efficiency": 11683.7688
+        },
+        "steps": 12,
+        "assignments": 52,
+        "ammo_timeline": [
+          [
+            0,
+            954
+          ],
+          [
+            1,
+            952
+          ],
+          [
+            2,
+            950
+          ],
+          [
+            3,
+            943
+          ],
+          [
+            4,
+            934
+          ],
+          [
+            5,
+            927
+          ],
+          [
+            6,
+            921
+          ],
+          [
+            7,
+            917
+          ],
+          [
+            8,
+            915
+          ],
+          [
+            9,
+            912
+          ],
+          [
+            10,
+            910
+          ],
+          [
+            11,
+            908
+          ]
+        ],
+        "key_timeline": [
+          [
+            0,
+            18
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ]
+      },
+      "llm": {
+        "seed": 2029,
+        "metrics": {
+          "steps_total": 12,
+          "blue_targets_total": 80,
+          "red_targets_total": 25,
+          "neutralized_blue": 36,
+          "neutralized_red": 16,
+          "blue_remaining": 44,
+          "red_remaining": 9,
+          "key_assets_initial": 20,
+          "key_assets_remaining": 0,
+          "assignments_total": 52,
+          "contention_total": 18,
+          "strike_efficiency": 37681.6398,
+          "weapon_cost": 9340.0,
+          "threat_damage": 13183.5,
+          "weapon_cost_unique": 1788.0,
+          "threat_damage_unique": 5241.2,
+          "target_coverage_ratio": 0.4952,
+          "avg_kill_probability": 0.7765,
+          "kill_probability_std": 0.0132,
+          "avg_strikes_per_assignment": 1.0,
+          "assignments_per_step": 4.3333,
+          "resource_efficiency": 1.673,
+          "combat_effect_score": 15158.1398,
+          "target_neutralization_rate": 0.4952,
+          "defense_assignments": 36.0,
+          "defense_efficiency": 25997.871,
+          "offense_assignments": 16.0,
+          "offense_efficiency": 11683.7688
+        },
+        "steps": 12,
+        "assignments": 52,
+        "llm_adopted_steps": 0,
+        "ammo_timeline": [
+          [
+            0,
+            954
+          ],
+          [
+            1,
+            952
+          ],
+          [
+            2,
+            950
+          ],
+          [
+            3,
+            943
+          ],
+          [
+            4,
+            934
+          ],
+          [
+            5,
+            927
+          ],
+          [
+            6,
+            921
+          ],
+          [
+            7,
+            917
+          ],
+          [
+            8,
+            915
+          ],
+          [
+            9,
+            912
+          ],
+          [
+            10,
+            910
+          ],
+          [
+            11,
+            908
+          ]
+        ],
+        "key_timeline": [
+          [
+            0,
+            18
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ]
+      }
+    }
+  ]
+}

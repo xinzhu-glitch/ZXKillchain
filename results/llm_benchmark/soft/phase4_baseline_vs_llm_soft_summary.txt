@@ -1,0 +1,13 @@
+LLM A/B Benchmark Summary
+Scenario: phase4_baseline_vs_llm_soft
+Trials: 4
+Composite win-rate: 0.0000
+
+Key metric means:
+- combat_effect_score: baseline=14922.4977, llm=14922.4977, delta=+0.0000, win_rate=0.0000
+- target_neutralization_rate: baseline=0.4952, llm=0.4952, delta=+0.0000, win_rate=0.0000
+- target_coverage_ratio: baseline=0.4952, llm=0.4952, delta=+0.0000, win_rate=0.0000
+- resource_efficiency: baseline=1.6556, llm=1.6556, delta=+0.0000, win_rate=0.0000
+- weapon_cost: baseline=9340.0000, llm=9340.0000, delta=+0.0000, win_rate=0.0000
+- threat_damage: baseline=13425.4000, llm=13425.4000, delta=+0.0000, win_rate=0.0000
+- key_assets_remaining: baseline=0.0000, llm=0.0000, delta=+0.0000, win_rate=0.0000

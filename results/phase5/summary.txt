@@ -1,0 +1,13 @@
+Phase 5 Strategy Evaluation Summary
+Total strategy pairs: 16
+Phase4 penetration model: outer_x=160.0, inner_x=64.0, power=1.00
+
+Top pairs:
+1. A=resource_saver | B=uav_swarm | score=0.6944 | def=0.6500 | off=0.5000 | key=1.0000 | rt=37.0484s
+2. A=counterstrike | B=uav_swarm | score=0.6798 | def=0.6000 | off=0.5000 | key=1.0000 | rt=43.2981s
+3. A=balanced | B=decoy_mix | score=0.6597 | def=0.5500 | off=0.5000 | key=1.0000 | rt=24.3871s
+4. A=counterstrike | B=bomber_focus | score=0.6519 | def=0.5500 | off=0.5000 | key=1.0000 | rt=27.3824s
+5. A=resource_saver | B=armored_push | score=0.6518 | def=0.6000 | off=0.5000 | key=1.0000 | rt=9.4689s
+6. A=resource_saver | B=bomber_focus | score=0.6467 | def=0.6500 | off=0.5000 | key=0.8333 | rt=23.5154s
+7. A=defense_first | B=uav_swarm | score=0.6210 | def=0.5500 | off=0.5000 | key=0.8333 | rt=47.2814s
+8. A=resource_saver | B=decoy_mix | score=0.6133 | def=0.6500 | off=0.5000 | key=0.6667 | rt=17.7228s

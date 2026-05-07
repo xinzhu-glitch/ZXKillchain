@@ -1,0 +1,1478 @@
+{
+  "_comment_file": "JSON does not support native comments. Use *_comment fields as inline documentation. Runtime only reads required parameter keys.",
+  "phase1": {
+    "_comment_phase": "Phase1 static single-wave assignment (one-shot full coverage).",
+    "m1_comment": "Number of recon units.",
+    "m1": 25,
+    "m2_comment": "Number of command units.",
+    "m2": 4,
+    "m3_comment": "Number of strike units.",
+    "m3": 30,
+    "n_targets_comment": "Number of hostile targets in this static snapshot.",
+    "n_targets": 20,
+    "seed_comment": "Random seed for reproducible initialization.",
+    "seed": 42,
+    "recon_units_base_comment": "Base recon templates used before count expansion.",
+    "recon_units_base": [
+      {
+        "name": "R1",
+        "position": [
+          10.0,
+          20.0
+        ],
+        "detect_range": 105.0,
+        "detect_prob": 0.93,
+        "cost": 520.0,
+        "threat": 0.18,
+        "capacity": 2
+      },
+      {
+        "name": "R2",
+        "position": [
+          12.0,
+          55.0
+        ],
+        "detect_range": 100.0,
+        "detect_prob": 0.91,
+        "cost": 500.0,
+        "threat": 0.2,
+        "capacity": 2
+      },
+      {
+        "name": "R3",
+        "position": [
+          8.0,
+          85.0
+        ],
+        "detect_range": 98.0,
+        "detect_prob": 0.9,
+        "cost": 510.0,
+        "threat": 0.19,
+        "capacity": 2
+      },
+      {
+        "name": "R4",
+        "position": [
+          15.0,
+          115.0
+        ],
+        "detect_range": 110.0,
+        "detect_prob": 0.92,
+        "cost": 530.0,
+        "threat": 0.22,
+        "capacity": 2
+      }
+    ],
+    "command_units_base_comment": "Base command templates used before count expansion.",
+    "command_units_base": [
+      {
+        "name": "C1",
+        "position": [
+          35.0,
+          35.0
+        ],
+        "command_range": 95.0,
+        "command_prob": 0.95,
+        "cost": 860.0,
+        "threat": 0.26,
+        "capacity": 3
+      },
+      {
+        "name": "C2",
+        "position": [
+          38.0,
+          95.0
+        ],
+        "command_range": 95.0,
+        "command_prob": 0.94,
+        "cost": 840.0,
+        "threat": 0.24,
+        "capacity": 3
+      }
+    ],
+    "strike_units_base_comment": "Base strike templates used before count expansion.",
+    "strike_units_base": [
+      {
+        "name": "S1",
+        "position": [
+          58.0,
+          18.0
+        ],
+        "strike_range": 75.0,
+        "hit_prob": 0.79,
+        "ammo_cost": 150.0
+      },
+      {
+        "name": "S2",
+        "position": [
+          60.0,
+          35.0
+        ],
+        "strike_range": 80.0,
+        "hit_prob": 0.83,
+        "ammo_cost": 165.0
+      },
+      {
+        "name": "S3",
+        "position": [
+          62.0,
+          52.0
+        ],
+        "strike_range": 78.0,
+        "hit_prob": 0.81,
+        "ammo_cost": 160.0
+      },
+      {
+        "name": "S4",
+        "position": [
+          64.0,
+          75.0
+        ],
+        "strike_range": 82.0,
+        "hit_prob": 0.84,
+        "ammo_cost": 170.0
+      },
+      {
+        "name": "S5",
+        "position": [
+          63.0,
+          95.0
+        ],
+        "strike_range": 80.0,
+        "hit_prob": 0.82,
+        "ammo_cost": 168.0
+      },
+      {
+        "name": "S6",
+        "position": [
+          59.0,
+          118.0
+        ],
+        "strike_range": 85.0,
+        "hit_prob": 0.86,
+        "ammo_cost": 175.0
+      }
+    ],
+    "targets_base_comment": "Base target templates used before count expansion.",
+    "targets_base": [
+      {
+        "name": "T1",
+        "position": [
+          92.0,
+          20.0
+        ],
+        "value": 820.0,
+        "damage_threshold": 0.58,
+        "speed": 4.0,
+        "heading": "west"
+      },
+      {
+        "name": "T2",
+        "position": [
+          95.0,
+          46.0
+        ],
+        "value": 760.0,
+        "damage_threshold": 0.55,
+        "speed": 3.0,
+        "heading": "west"
+      },
+      {
+        "name": "T3",
+        "position": [
+          90.0,
+          78.0
+        ],
+        "value": 800.0,
+        "damage_threshold": 0.57,
+        "speed": 2.0,
+        "heading": "west"
+      },
+      {
+        "name": "T4",
+        "position": [
+          96.0,
+          108.0
+        ],
+        "value": 780.0,
+        "damage_threshold": 0.56,
+        "speed": 3.5,
+        "heading": "west"
+      }
+    ],
+    "_comment_scale_up_tuning": "When scale grows: first ensure feasibility constraints before optimizer tuning. In current code capacities are fixed (recon cap=2, command cap=3), so usually need m1*2 >= n_targets and m2*3 >= n_targets for full coverage. If feasible but still hard to solve, increase MO-FWA pop_size/max_gen/sparks_per_firework in algorithms.phase1."
+  },
+  "phase2": {
+    "_comment_phase": "Phase2 dynamic single-wave rolling replanning.",
+    "m1_comment": "Number of recon units.",
+    "m1": 25,
+    "m2_comment": "Number of command units.",
+    "m2": 4,
+    "m3_comment": "Number of strike units.",
+    "m3": 30,
+    "n_targets_comment": "Number of dynamic targets generated in the scenario.",
+    "n_targets": 20,
+    "total_steps_comment": "Simulation horizon (decision steps). Larger value allows more opportunities to neutralize moving targets.",
+    "total_steps": 6,
+    "dt_comment": "Time step size. Smaller dt gives finer control but more computations; larger dt causes bigger target jumps.",
+    "dt": 1.0,
+    "seed_comment": "Random seed for scenario/optimizer reproducibility.",
+    "seed": 2026,
+    "recon_units_base": [
+      {
+        "name": "R1",
+        "position": [
+          10.0,
+          20.0
+        ],
+        "detect_range": 115.0,
+        "detect_prob": 0.93,
+        "cost": 520.0,
+        "threat": 0.18,
+        "capacity": 3
+      },
+      {
+        "name": "R2",
+        "position": [
+          12.0,
+          55.0
+        ],
+        "detect_range": 110.0,
+        "detect_prob": 0.91,
+        "cost": 500.0,
+        "threat": 0.2,
+        "capacity": 3
+      },
+      {
+        "name": "R3",
+        "position": [
+          8.0,
+          85.0
+        ],
+        "detect_range": 108.0,
+        "detect_prob": 0.9,
+        "cost": 510.0,
+        "threat": 0.19,
+        "capacity": 3
+      },
+      {
+        "name": "R4",
+        "position": [
+          15.0,
+          115.0
+        ],
+        "detect_range": 118.0,
+        "detect_prob": 0.92,
+        "cost": 530.0,
+        "threat": 0.22,
+        "capacity": 3
+      }
+    ],
+    "command_units_base": [
+      {
+        "name": "C1",
+        "position": [
+          35.0,
+          35.0
+        ],
+        "command_range": 102.0,
+        "command_prob": 0.95,
+        "cost": 860.0,
+        "threat": 0.26,
+        "capacity": 3
+      },
+      {
+        "name": "C2",
+        "position": [
+          38.0,
+          95.0
+        ],
+        "command_range": 102.0,
+        "command_prob": 0.94,
+        "cost": 840.0,
+        "threat": 0.24,
+        "capacity": 3
+      }
+    ],
+    "strike_units_base": [
+      {
+        "name": "S1",
+        "position": [
+          58.0,
+          16.0
+        ],
+        "strike_range": 85.0,
+        "hit_prob": 0.82,
+        "ammo_cost": 150.0
+      },
+      {
+        "name": "S2",
+        "position": [
+          60.0,
+          32.0
+        ],
+        "strike_range": 88.0,
+        "hit_prob": 0.85,
+        "ammo_cost": 165.0
+      },
+      {
+        "name": "S3",
+        "position": [
+          62.0,
+          48.0
+        ],
+        "strike_range": 88.0,
+        "hit_prob": 0.84,
+        "ammo_cost": 160.0
+      },
+      {
+        "name": "S4",
+        "position": [
+          64.0,
+          70.0
+        ],
+        "strike_range": 90.0,
+        "hit_prob": 0.86,
+        "ammo_cost": 170.0
+      },
+      {
+        "name": "S5",
+        "position": [
+          63.0,
+          92.0
+        ],
+        "strike_range": 90.0,
+        "hit_prob": 0.85,
+        "ammo_cost": 168.0
+      },
+      {
+        "name": "S6",
+        "position": [
+          59.0,
+          116.0
+        ],
+        "strike_range": 92.0,
+        "hit_prob": 0.88,
+        "ammo_cost": 175.0
+      }
+    ],
+    "targets_base": [
+      {
+        "name": "T1",
+        "category": "uav",
+        "position": [
+          132.0,
+          18.0
+        ],
+        "velocity": [
+          -11.0,
+          2.0
+        ],
+        "value": 780.0,
+        "damage_threshold": 0.53
+      },
+      {
+        "name": "T2",
+        "category": "uav",
+        "position": [
+          136.0,
+          48.0
+        ],
+        "velocity": [
+          -12.0,
+          -1.5
+        ],
+        "value": 760.0,
+        "damage_threshold": 0.54
+      },
+      {
+        "name": "T3",
+        "category": "bomber",
+        "position": [
+          145.0,
+          80.0
+        ],
+        "velocity": [
+          -10.0,
+          0.0
+        ],
+        "value": 980.0,
+        "damage_threshold": 0.6
+      },
+      {
+        "name": "T4",
+        "category": "missile_truck",
+        "position": [
+          138.0,
+          110.0
+        ],
+        "velocity": [
+          -9.0,
+          -2.0
+        ],
+        "value": 860.0,
+        "damage_threshold": 0.56
+      }
+    ],
+    "_comment_scale_up_tuning": "For larger dynamic problems, increase algorithms.phase2 pop_size/max_gen first; then increase total_steps if targets cannot be resolved in time. If target motion is too abrupt per step, reduce dt."
+  },
+  "phase3": {
+    "_comment_phase": "Phase3 multi-wave sustained defense with cross-wave resource carry-over.",
+    "m1_comment": "Number of recon units.",
+    "m1": 25,
+    "m2_comment": "Number of command units.",
+    "m2": 4,
+    "m3_comment": "Number of strike units.",
+    "m3": 30,
+    "waves_comment": "Number of attack waves.",
+    "waves": 5,
+    "targets_per_wave_comment": "Targets generated per wave.",
+    "targets_per_wave": 20,
+    "max_steps_per_wave_comment": "Maximum decision steps within each wave.",
+    "max_steps_per_wave": 6,
+    "strike_ammo_init_comment": "Initial ammo per strike unit at simulation start.",
+    "strike_ammo_init": 4,
+    "strike_cooldown_steps_comment": "Cooldown steps after a strike is used once.",
+    "strike_cooldown_steps": 1,
+    "recon_attrition_prob_comment": "Per-wave probability that a used recon unit becomes unavailable.",
+    "recon_attrition_prob": 0.04,
+    "command_attrition_prob_comment": "Per-wave probability that a used command unit becomes unavailable.",
+    "command_attrition_prob": 0.03,
+    "dt_comment": "Time step size for target movement.",
+    "dt": 1.0,
+    "seed_comment": "Random seed for reproducibility.",
+    "seed": 2026,
+    "recon_units_base": [
+      {
+        "name": "R1",
+        "position": [
+          10.0,
+          18.0
+        ],
+        "detect_range": 120.0,
+        "detect_prob": 0.93,
+        "cost": 520.0,
+        "threat": 0.18,
+        "capacity": 3
+      },
+      {
+        "name": "R2",
+        "position": [
+          12.0,
+          46.0
+        ],
+        "detect_range": 118.0,
+        "detect_prob": 0.91,
+        "cost": 500.0,
+        "threat": 0.2,
+        "capacity": 3
+      },
+      {
+        "name": "R3",
+        "position": [
+          9.0,
+          74.0
+        ],
+        "detect_range": 116.0,
+        "detect_prob": 0.9,
+        "cost": 510.0,
+        "threat": 0.19,
+        "capacity": 3
+      },
+      {
+        "name": "R4",
+        "position": [
+          11.0,
+          102.0
+        ],
+        "detect_range": 120.0,
+        "detect_prob": 0.92,
+        "cost": 530.0,
+        "threat": 0.22,
+        "capacity": 3
+      },
+      {
+        "name": "R5",
+        "position": [
+          14.0,
+          128.0
+        ],
+        "detect_range": 122.0,
+        "detect_prob": 0.91,
+        "cost": 540.0,
+        "threat": 0.21,
+        "capacity": 3
+      }
+    ],
+    "command_units_base": [
+      {
+        "name": "C1",
+        "position": [
+          34.0,
+          28.0
+        ],
+        "command_range": 108.0,
+        "command_prob": 0.95,
+        "cost": 860.0,
+        "threat": 0.26,
+        "capacity": 3
+      },
+      {
+        "name": "C2",
+        "position": [
+          36.0,
+          76.0
+        ],
+        "command_range": 108.0,
+        "command_prob": 0.94,
+        "cost": 840.0,
+        "threat": 0.24,
+        "capacity": 3
+      },
+      {
+        "name": "C3",
+        "position": [
+          37.0,
+          122.0
+        ],
+        "command_range": 108.0,
+        "command_prob": 0.95,
+        "cost": 870.0,
+        "threat": 0.25,
+        "capacity": 3
+      }
+    ],
+    "strike_units_base": [
+      {
+        "name": "S1",
+        "position": [
+          58.0,
+          16.0
+        ],
+        "strike_range": 90.0,
+        "hit_prob": 0.83,
+        "ammo_cost": 150.0
+      },
+      {
+        "name": "S2",
+        "position": [
+          60.0,
+          30.0
+        ],
+        "strike_range": 90.0,
+        "hit_prob": 0.84,
+        "ammo_cost": 160.0
+      },
+      {
+        "name": "S3",
+        "position": [
+          61.0,
+          44.0
+        ],
+        "strike_range": 92.0,
+        "hit_prob": 0.85,
+        "ammo_cost": 165.0
+      },
+      {
+        "name": "S4",
+        "position": [
+          63.0,
+          62.0
+        ],
+        "strike_range": 92.0,
+        "hit_prob": 0.86,
+        "ammo_cost": 168.0
+      },
+      {
+        "name": "S5",
+        "position": [
+          64.0,
+          80.0
+        ],
+        "strike_range": 94.0,
+        "hit_prob": 0.86,
+        "ammo_cost": 172.0
+      },
+      {
+        "name": "S6",
+        "position": [
+          63.0,
+          98.0
+        ],
+        "strike_range": 94.0,
+        "hit_prob": 0.87,
+        "ammo_cost": 175.0
+      },
+      {
+        "name": "S7",
+        "position": [
+          61.0,
+          116.0
+        ],
+        "strike_range": 96.0,
+        "hit_prob": 0.88,
+        "ammo_cost": 180.0
+      },
+      {
+        "name": "S8",
+        "position": [
+          59.0,
+          132.0
+        ],
+        "strike_range": 96.0,
+        "hit_prob": 0.89,
+        "ammo_cost": 185.0
+      }
+    ],
+    "wave_templates_comment": "Template waves. Runtime cycles templates when waves > template count.",
+    "wave_templates": [
+      [
+        {
+          "category": "tank",
+          "position": [
+            158.0,
+            20.0
+          ],
+          "velocity": [
+            -8.0,
+            1.0
+          ],
+          "value": 740.0,
+          "damage_threshold": 0.5
+        },
+        {
+          "category": "tank",
+          "position": [
+            162.0,
+            44.0
+          ],
+          "velocity": [
+            -7.5,
+            -1.0
+          ],
+          "value": 730.0,
+          "damage_threshold": 0.5
+        },
+        {
+          "category": "uav",
+          "position": [
+            156.0,
+            78.0
+          ],
+          "velocity": [
+            -10.0,
+            -0.5
+          ],
+          "value": 780.0,
+          "damage_threshold": 0.54
+        },
+        {
+          "category": "uav",
+          "position": [
+            160.0,
+            108.0
+          ],
+          "velocity": [
+            -10.0,
+            1.0
+          ],
+          "value": 790.0,
+          "damage_threshold": 0.55
+        }
+      ],
+      [
+        {
+          "category": "bomber",
+          "position": [
+            166.0,
+            26.0
+          ],
+          "velocity": [
+            -9.0,
+            0.0
+          ],
+          "value": 960.0,
+          "damage_threshold": 0.6
+        },
+        {
+          "category": "uav",
+          "position": [
+            168.0,
+            54.0
+          ],
+          "velocity": [
+            -11.0,
+            -1.0
+          ],
+          "value": 800.0,
+          "damage_threshold": 0.55
+        },
+        {
+          "category": "missile_truck",
+          "position": [
+            164.0,
+            88.0
+          ],
+          "velocity": [
+            -8.0,
+            0.5
+          ],
+          "value": 870.0,
+          "damage_threshold": 0.57
+        },
+        {
+          "category": "tank",
+          "position": [
+            170.0,
+            122.0
+          ],
+          "velocity": [
+            -7.0,
+            -1.0
+          ],
+          "value": 760.0,
+          "damage_threshold": 0.51
+        }
+      ],
+      [
+        {
+          "category": "uav",
+          "position": [
+            171.0,
+            18.0
+          ],
+          "velocity": [
+            -12.0,
+            1.5
+          ],
+          "value": 820.0,
+          "damage_threshold": 0.56
+        },
+        {
+          "category": "uav",
+          "position": [
+            172.0,
+            46.0
+          ],
+          "velocity": [
+            -11.5,
+            -1.5
+          ],
+          "value": 810.0,
+          "damage_threshold": 0.55
+        },
+        {
+          "category": "bomber",
+          "position": [
+            174.0,
+            82.0
+          ],
+          "velocity": [
+            -9.0,
+            0.0
+          ],
+          "value": 980.0,
+          "damage_threshold": 0.61
+        },
+        {
+          "category": "missile_truck",
+          "position": [
+            168.0,
+            114.0
+          ],
+          "velocity": [
+            -8.5,
+            -1.0
+          ],
+          "value": 880.0,
+          "damage_threshold": 0.58
+        }
+      ],
+      [
+        {
+          "category": "tank",
+          "position": [
+            176.0,
+            24.0
+          ],
+          "velocity": [
+            -8.0,
+            0.0
+          ],
+          "value": 760.0,
+          "damage_threshold": 0.51
+        },
+        {
+          "category": "uav",
+          "position": [
+            178.0,
+            60.0
+          ],
+          "velocity": [
+            -12.0,
+            -0.5
+          ],
+          "value": 830.0,
+          "damage_threshold": 0.56
+        },
+        {
+          "category": "missile_truck",
+          "position": [
+            173.0,
+            92.0
+          ],
+          "velocity": [
+            -9.0,
+            0.0
+          ],
+          "value": 900.0,
+          "damage_threshold": 0.58
+        },
+        {
+          "category": "bomber",
+          "position": [
+            175.0,
+            128.0
+          ],
+          "velocity": [
+            -9.5,
+            -1.0
+          ],
+          "value": 990.0,
+          "damage_threshold": 0.62
+        }
+      ],
+      [
+        {
+          "category": "uav",
+          "position": [
+            180.0,
+            22.0
+          ],
+          "velocity": [
+            -12.0,
+            1.0
+          ],
+          "value": 840.0,
+          "damage_threshold": 0.57
+        },
+        {
+          "category": "uav",
+          "position": [
+            182.0,
+            52.0
+          ],
+          "velocity": [
+            -12.0,
+            -1.0
+          ],
+          "value": 830.0,
+          "damage_threshold": 0.56
+        },
+        {
+          "category": "bomber",
+          "position": [
+            184.0,
+            88.0
+          ],
+          "velocity": [
+            -10.0,
+            0.0
+          ],
+          "value": 1020.0,
+          "damage_threshold": 0.63
+        },
+        {
+          "category": "missile_truck",
+          "position": [
+            179.0,
+            118.0
+          ],
+          "velocity": [
+            -9.0,
+            -0.5
+          ],
+          "value": 920.0,
+          "damage_threshold": 0.59
+        }
+      ]
+    ],
+    "_comment_scale_up_tuning": "If waves*targets_per_wave increases, tune both resources and optimizer: (1) increase strike_ammo_init and/or max_steps_per_wave for throughput, (2) increase algorithms.phase3 n_wolves and n_iter for search quality, (3) keep sigmoid_gain moderate to avoid over-aggressive binarization."
+  },
+  "phase4": {
+    "_comment_phase": "Phase4 bidirectional attack-defense joint optimization.",
+    "war_scale_comment": "Phase4 war-scale selector used by CLI: 0=small, 1=large.",
+    "default_war_scale": 0,
+    "war_scale_presets_comment": "Per-scale counts and horizon. Other fields remain shared across both phase4 scales.",
+    "war_scale_presets": {
+      "0": {
+        "war_scale_label": "small",
+        "m1_comment": "Number of recon units.",
+        "m1": 25,
+        "m2_comment": "Number of command units.",
+        "m2": 4,
+        "m3_comment": "Number of strike units.",
+        "m3": 30,
+        "blue_targets_comment": "Number of incoming hostile targets for defense mission.",
+        "blue_targets": 20,
+        "red_targets_comment": "Number of enemy key nodes for offense mission.",
+        "red_targets": 4,
+        "total_steps_comment": "Total joint decision steps.",
+        "total_steps": 8,
+        "strike_ammo_init_comment": "Initial ammo per strike unit.",
+        "strike_ammo_init": 5,
+        "key_assets_init_comment": "Initial count of own key assets to protect.",
+        "key_assets_init": 6
+      },
+      "1": {
+        "war_scale_label": "large",
+        "m1_comment": "Number of recon units.",
+        "m1": 100,
+        "m2_comment": "Number of command units.",
+        "m2": 12,
+        "m3_comment": "Number of strike units.",
+        "m3": 120,
+        "blue_targets_comment": "Number of incoming hostile targets for defense mission.",
+        "blue_targets": 80,
+        "red_targets_comment": "Number of enemy key nodes for offense mission.",
+        "red_targets": 25,
+        "total_steps_comment": "Total joint decision steps.",
+        "total_steps": 12,
+        "strike_ammo_init_comment": "Initial ammo per strike unit.",
+        "strike_ammo_init": 8,
+        "key_assets_init_comment": "Initial count of own key assets to protect.",
+        "key_assets_init": 20
+      }
+    },
+    "strike_cooldown_steps_comment": "Strike reuse cooldown.",
+    "strike_cooldown_steps": 1,
+    "defense_priority_comment": "Defense mission value multiplier in joint objective.",
+    "defense_priority": 1.35,
+    "offense_priority_comment": "Offense mission value multiplier in joint objective.",
+    "offense_priority": 1.0,
+    "penetration_probabilities_comment": "Probability of blue target type penetrating own key assets each step when still active.",
+    "penetration_probabilities": {
+      "uav": 0.06,
+      "bomber": 0.12,
+      "missile_truck": 0.1,
+      "tank": 0.04
+    },
+    "penetration_outer_x_comment": "Blue targets with x >= outer_x cannot damage key assets yet; this gates penetration to approaching threats only.",
+    "penetration_outer_x": 178.0,
+    "penetration_inner_x_comment": "Blue targets with x <= inner_x use full category penetration probability.",
+    "penetration_inner_x": 88.0,
+    "penetration_distance_power_comment": "How sharply penetration risk ramps from outer_x to inner_x. Larger => more late-stage concentration.",
+    "penetration_distance_power": 1.0,
+    "dt_comment": "Time step size for target movement.",
+    "dt": 1.0,
+    "seed_comment": "Random seed for reproducibility.",
+    "seed": 4242,
+    "recon_units_base": [
+      {
+        "name": "R1",
+        "position": [
+          8.0,
+          18.0
+        ],
+        "detect_range": 126.0,
+        "detect_prob": 0.93,
+        "cost": 520.0,
+        "threat": 0.18,
+        "capacity": 3
+      },
+      {
+        "name": "R2",
+        "position": [
+          10.0,
+          48.0
+        ],
+        "detect_range": 124.0,
+        "detect_prob": 0.91,
+        "cost": 500.0,
+        "threat": 0.2,
+        "capacity": 3
+      },
+      {
+        "name": "R3",
+        "position": [
+          9.0,
+          80.0
+        ],
+        "detect_range": 122.0,
+        "detect_prob": 0.9,
+        "cost": 510.0,
+        "threat": 0.19,
+        "capacity": 3
+      },
+      {
+        "name": "R4",
+        "position": [
+          12.0,
+          110.0
+        ],
+        "detect_range": 124.0,
+        "detect_prob": 0.92,
+        "cost": 530.0,
+        "threat": 0.22,
+        "capacity": 3
+      },
+      {
+        "name": "R5",
+        "position": [
+          14.0,
+          136.0
+        ],
+        "detect_range": 126.0,
+        "detect_prob": 0.91,
+        "cost": 540.0,
+        "threat": 0.21,
+        "capacity": 3
+      }
+    ],
+    "command_units_base": [
+      {
+        "name": "C1",
+        "position": [
+          34.0,
+          24.0
+        ],
+        "command_range": 112.0,
+        "command_prob": 0.95,
+        "cost": 860.0,
+        "threat": 0.26,
+        "capacity": 3
+      },
+      {
+        "name": "C2",
+        "position": [
+          35.0,
+          76.0
+        ],
+        "command_range": 112.0,
+        "command_prob": 0.94,
+        "cost": 840.0,
+        "threat": 0.24,
+        "capacity": 3
+      },
+      {
+        "name": "C3",
+        "position": [
+          37.0,
+          126.0
+        ],
+        "command_range": 112.0,
+        "command_prob": 0.95,
+        "cost": 870.0,
+        "threat": 0.25,
+        "capacity": 3
+      }
+    ],
+    "strike_units_base": [
+      {
+        "name": "S1",
+        "position": [
+          58.0,
+          16.0
+        ],
+        "strike_range": 95.0,
+        "hit_prob": 0.84,
+        "ammo_cost": 152.0
+      },
+      {
+        "name": "S2",
+        "position": [
+          60.0,
+          30.0
+        ],
+        "strike_range": 95.0,
+        "hit_prob": 0.85,
+        "ammo_cost": 160.0
+      },
+      {
+        "name": "S3",
+        "position": [
+          61.0,
+          46.0
+        ],
+        "strike_range": 96.0,
+        "hit_prob": 0.86,
+        "ammo_cost": 165.0
+      },
+      {
+        "name": "S4",
+        "position": [
+          63.0,
+          64.0
+        ],
+        "strike_range": 96.0,
+        "hit_prob": 0.87,
+        "ammo_cost": 170.0
+      },
+      {
+        "name": "S5",
+        "position": [
+          64.0,
+          82.0
+        ],
+        "strike_range": 98.0,
+        "hit_prob": 0.87,
+        "ammo_cost": 174.0
+      },
+      {
+        "name": "S6",
+        "position": [
+          64.0,
+          100.0
+        ],
+        "strike_range": 98.0,
+        "hit_prob": 0.88,
+        "ammo_cost": 176.0
+      },
+      {
+        "name": "S7",
+        "position": [
+          62.0,
+          118.0
+        ],
+        "strike_range": 100.0,
+        "hit_prob": 0.89,
+        "ammo_cost": 182.0
+      },
+      {
+        "name": "S8",
+        "position": [
+          60.0,
+          136.0
+        ],
+        "strike_range": 100.0,
+        "hit_prob": 0.9,
+        "ammo_cost": 186.0
+      }
+    ],
+    "blue_targets_base": [
+      {
+        "name": "B1",
+        "mission": "defense",
+        "category": "uav",
+        "position": [
+          176.0,
+          20.0
+        ],
+        "velocity": [
+          -12.0,
+          1.0
+        ],
+        "value": 840.0,
+        "damage_threshold": 0.56
+      },
+      {
+        "name": "B2",
+        "mission": "defense",
+        "category": "uav",
+        "position": [
+          178.0,
+          52.0
+        ],
+        "velocity": [
+          -12.0,
+          -1.0
+        ],
+        "value": 830.0,
+        "damage_threshold": 0.56
+      },
+      {
+        "name": "B3",
+        "mission": "defense",
+        "category": "bomber",
+        "position": [
+          182.0,
+          86.0
+        ],
+        "velocity": [
+          -10.0,
+          0.0
+        ],
+        "value": 1020.0,
+        "damage_threshold": 0.63
+      },
+      {
+        "name": "B4",
+        "mission": "defense",
+        "category": "missile_truck",
+        "position": [
+          179.0,
+          118.0
+        ],
+        "velocity": [
+          -9.0,
+          -0.5
+        ],
+        "value": 920.0,
+        "damage_threshold": 0.59
+      },
+      {
+        "name": "B5",
+        "mission": "defense",
+        "category": "tank",
+        "position": [
+          172.0,
+          138.0
+        ],
+        "velocity": [
+          -8.0,
+          -0.5
+        ],
+        "value": 770.0,
+        "damage_threshold": 0.52
+      }
+    ],
+    "red_targets_base": [
+      {
+        "name": "RNode1",
+        "mission": "offense",
+        "category": "radar",
+        "position": [
+          142.0,
+          24.0
+        ],
+        "velocity": [
+          -2.0,
+          0.0
+        ],
+        "value": 900.0,
+        "damage_threshold": 0.58
+      },
+      {
+        "name": "RNode2",
+        "mission": "offense",
+        "category": "command_post",
+        "position": [
+          146.0,
+          60.0
+        ],
+        "velocity": [
+          -1.5,
+          0.0
+        ],
+        "value": 980.0,
+        "damage_threshold": 0.6
+      },
+      {
+        "name": "RNode3",
+        "mission": "offense",
+        "category": "ammo_depot",
+        "position": [
+          150.0,
+          96.0
+        ],
+        "velocity": [
+          -1.0,
+          0.0
+        ],
+        "value": 950.0,
+        "damage_threshold": 0.59
+      },
+      {
+        "name": "RNode4",
+        "mission": "offense",
+        "category": "airfield",
+        "position": [
+          152.0,
+          130.0
+        ],
+        "velocity": [
+          -1.0,
+          -0.2
+        ],
+        "value": 1040.0,
+        "damage_threshold": 0.62
+      }
+    ],
+    "_comment_scale_up_tuning": "When war_scale=1, usually increase total_steps and strike_ammo_init first to avoid defense starvation, then increase algorithms.phase4 n_wolves/n_iter for better joint assignment quality. defense_priority controls defense bias (higher => safer assets, usually less offense pressure)."
+  },
+  "phase5": {
+    "_comment_phase": "Phase5 strategy-vs-strategy batch evaluation on top of Phase4 simulator.",
+    "a_strategy_count_comment": "How many A-side strategies to include from built-in strategy list.",
+    "a_strategy_count": 4,
+    "b_strategy_count_comment": "How many B-side strategies to include from built-in strategy list.",
+    "b_strategy_count": 4,
+    "seed_comment": "Base seed offset for pairwise evaluation reproducibility.",
+    "seed": 9001,
+    "a_strategies_comment": "A-side strategy templates available to evaluation grid.",
+    "a_strategies": [
+      {
+        "name": "defense_first",
+        "defense_priority": 1.55,
+        "offense_priority": 0.85,
+        "strike_ammo_init": 5,
+        "cooldown_steps": 1
+      },
+      {
+        "name": "balanced",
+        "defense_priority": 1.3,
+        "offense_priority": 1.0,
+        "strike_ammo_init": 5,
+        "cooldown_steps": 1
+      },
+      {
+        "name": "counterstrike",
+        "defense_priority": 1.1,
+        "offense_priority": 1.22,
+        "strike_ammo_init": 5,
+        "cooldown_steps": 1
+      },
+      {
+        "name": "resource_saver",
+        "defense_priority": 1.25,
+        "offense_priority": 0.95,
+        "strike_ammo_init": 4,
+        "cooldown_steps": 2
+      }
+    ],
+    "b_strategies_comment": "B-side strategy templates available to evaluation grid.",
+    "b_strategies": [
+      {
+        "name": "uav_swarm",
+        "blue_layout": [
+          "uav",
+          "uav",
+          "uav",
+          "uav",
+          "missile_truck"
+        ],
+        "speed_scale": 1.15,
+        "threshold_shift": -0.02,
+        "value_scale": 0.95,
+        "red_hardening": 0.1
+      },
+      {
+        "name": "bomber_focus",
+        "blue_layout": [
+          "bomber",
+          "uav",
+          "bomber",
+          "missile_truck",
+          "uav"
+        ],
+        "speed_scale": 1.0,
+        "threshold_shift": 0.03,
+        "value_scale": 1.08,
+        "red_hardening": 0.2
+      },
+      {
+        "name": "armored_push",
+        "blue_layout": [
+          "tank",
+          "tank",
+          "missile_truck",
+          "bomber",
+          "missile_truck"
+        ],
+        "speed_scale": 0.88,
+        "threshold_shift": 0.02,
+        "value_scale": 1.05,
+        "red_hardening": 0.25
+      },
+      {
+        "name": "decoy_mix",
+        "blue_layout": [
+          "uav",
+          "uav",
+          "tank",
+          "bomber",
+          "missile_truck"
+        ],
+        "speed_scale": 1.05,
+        "threshold_shift": 0.0,
+        "value_scale": 1.0,
+        "red_hardening": 0.15
+      }
+    ],
+    "category_template_comment": "Base category parameters used to rebuild blue targets under B strategies.",
+    "category_template": {
+      "uav": {
+        "value": 830.0,
+        "threshold": 0.56,
+        "velocity": [
+          -12.0,
+          1.0
+        ]
+      },
+      "bomber": {
+        "value": 1020.0,
+        "threshold": 0.63,
+        "velocity": [
+          -10.0,
+          0.0
+        ]
+      },
+      "missile_truck": {
+        "value": 920.0,
+        "threshold": 0.59,
+        "velocity": [
+          -9.0,
+          -0.5
+        ]
+      },
+      "tank": {
+        "value": 770.0,
+        "threshold": 0.52,
+        "velocity": [
+          -8.0,
+          -0.5
+        ]
+      }
+    },
+    "_comment_scale_up_tuning": "Evaluation complexity grows as a_strategy_count * b_strategy_count. For larger Phase4 scales, keep this grid moderate first, then expand strategy counts after single-run runtime is acceptable."
+  },
+  "algorithms": {
+    "phase1": {
+      "_comment_phase": "MO-FWA for Phase1 static assignment.",
+      "name_comment": "Algorithm identifier used for documentation.",
+      "name": "MO-FWA",
+      "pop_size_comment": "Number of fireworks (population size). Scale-up: increase first for better global exploration.",
+      "pop_size": 10,
+      "max_gen_comment": "Number of generations. Scale-up: increase when convergence is insufficient.",
+      "max_gen": 20,
+      "sparks_per_firework_comment": "Local perturbations per firework. Scale-up: increase for stronger neighborhood search.",
+      "sparks_per_firework": 3,
+      "_comment_phase1_runtime_error": "If RuntimeError says no full-coverage feasible chain, check hard feasibility (m1/m2 capacities vs n_targets) before only increasing pop_size/max_gen/sparks_per_firework."
+    },
+    "phase2": {
+      "_comment_phase": "MO-FWA for Phase2 rolling dynamic replanning.",
+      "name_comment": "Algorithm identifier used for documentation.",
+      "name": "MO-FWA",
+      "pop_size_comment": "Population size per step. Increase for larger dynamic candidate space.",
+      "pop_size": 8,
+      "max_gen_comment": "Iterations per step. Increase if per-step quality is unstable.",
+      "max_gen": 12,
+      "sparks_per_firework_comment": "Local perturbation count. Increase for better local repairs under motion changes.",
+      "sparks_per_firework": 2
+    },
+    "phase3": {
+      "_comment_phase": "BGWO for Phase3 multi-wave optimization.",
+      "name_comment": "Algorithm identifier used for documentation.",
+      "name": "BGWO",
+      "n_wolves_comment": "Pack size. Increase for broader exploration in large wave problems.",
+      "n_wolves": 14,
+      "n_iter_comment": "Optimization iterations. Increase for better convergence quality.",
+      "n_iter": 22,
+      "sigmoid_gain_comment": "Binary projection aggressiveness. Larger => harder 0/1 decisions; smaller => smoother stochastic exploration.",
+      "sigmoid_gain": 8.0
+    },
+    "phase4": {
+      "_comment_phase": "Hybrid-BGWO for joint defense-offense optimization.",
+      "name_comment": "Algorithm identifier used for documentation.",
+      "name": "Hybrid-BGWO",
+      "n_wolves_comment": "Pack size for joint candidate space.",
+      "n_wolves": 64,
+      "n_iter_comment": "Optimization iterations for each time step.",
+      "n_iter": 100,
+      "sigmoid_gain_comment": "Binary projection aggressiveness in joint mission assignment.",
+      "sigmoid_gain": 8.0,
+      "_comment_scale_up_tuning": "As joint mission scale grows, raise n_wolves first, then n_iter. Keep sigmoid_gain in a moderate range to avoid too-greedy binary collapse.",
+      "_original_n_wolves": 16,
+      "_original_n_iter": 24
+    }
+  }
+}

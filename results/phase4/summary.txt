@@ -1,0 +1,31 @@
+Phase 4 Bidirectional Ops Summary
+Algorithm: Hybrid-BGWO
+War scale: 0
+Penetration model: outer_x=178.0, inner_x=88.0, power=1.00
+Strike efficiency: 8966.7117
+Weapon cost: 2332.0000
+Threat damage: 3526.6000
+Combat effect score: 3108.1117
+Resource efficiency: 1.5305
+Target coverage ratio: 0.5417
+Target neutralization rate: 0.5417
+Avg kill probability: 0.7751 (std=0.0104)
+Avg strikes/assignment: 1.0000
+Assignments/step: 1.6250
+Defense neutralized: 11/20
+Offense neutralized: 2/4
+Defense assignments: 11 | efficiency=7520.9143
+Offense assignments: 2 | efficiency=1445.7974
+Key assets remaining: 2/6
+Assignments total: 13
+Contention total: 2
+
+Step details:
+step=0 def_asg=0 off_asg=0 cont=0 def_w=1.350 off_w=1.000 blue_after=20 red_after=4 key_assets=6
+step=1 def_asg=0 off_asg=1 cont=0 def_w=1.350 off_w=1.000 blue_after=20 red_after=3 key_assets=6
+step=2 def_asg=0 off_asg=0 cont=0 def_w=1.350 off_w=1.000 blue_after=20 red_after=3 key_assets=6
+step=3 def_asg=1 off_asg=1 cont=0 def_w=1.350 off_w=1.000 blue_after=19 red_after=2 key_assets=5
+step=4 def_asg=4 off_asg=0 cont=0 def_w=1.350 off_w=1.000 blue_after=15 red_after=2 key_assets=5
+step=5 def_asg=3 off_asg=0 cont=0 def_w=1.350 off_w=1.000 blue_after=12 red_after=2 key_assets=5
+step=6 def_asg=2 off_asg=0 cont=1 def_w=1.350 off_w=1.000 blue_after=10 red_after=2 key_assets=2
+step=7 def_asg=1 off_asg=0 cont=1 def_w=1.350 off_w=1.000 blue_after=9 red_after=2 key_assets=2

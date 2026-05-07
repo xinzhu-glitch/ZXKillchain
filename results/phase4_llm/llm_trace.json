@@ -1,0 +1,378 @@
+[
+  {
+    "step": 0,
+    "adopted": false,
+    "fallback_reason": "llm_error:No JSON object found in LLM response",
+    "base_priorities": {
+      "defense": 1.35,
+      "offense": 1.0
+    },
+    "used_priorities": {
+      "defense": 1.35,
+      "offense": 1.0
+    },
+    "priority_targets_used": [],
+    "priority_targets_by_mission": {
+      "defense": [],
+      "offense": []
+    },
+    "target_boosts_used": {
+      "defense": 1.0,
+      "offense": 1.0
+    },
+    "safety_gate": {
+      "triggered": false,
+      "floor": 0.0,
+      "reason": "not_evaluated"
+    },
+    "llm": {
+      "prompt": "You control Phase4 policy knobs only. active_blue are incoming defense threats; active_red are counterstrike nodes.\nGoal: improve combat_effect_score = strike_efficiency - weapon_cost - threat_damage while preserving key assets and coverage.\nRules: use defensive_watchlist first when asset risk is high; use offensive_watchlist only when defense is stable. Do not boost every target.\nRatio rubric: emergency defense 0.88-0.98; high defense 0.75-0.87; balanced 0.55-0.74; exploitation 0.25-0.54; pure offense 0.05-0.24.\nBoost rubric: defense_target_boost 1.20-1.55 for urgent blue threats; offense_target_boost 1.05-1.25 for selected red nodes; use 1.0 for no boost.\nSet suppress_offense=true if key_asset_ratio<=0.5 or active_blue_count >= 4*max(1, active_red_count).\nReturn exactly this JSON schema with numeric fields in range and target names from allowed_targets only:\n{\n  \"situation_assessment\": \"brief risk state\",\n  \"intent\": \"brief step intent\",\n  \"primary_threat\": \"one allowed target or risk phrase\",\n  \"defense_priority_targets\": [\"blue_target_name\"],\n  \"offense_priority_targets\": [\"red_target_name\"],\n  \"resource_conservation\": 0.0,\n  \"defense_offense_ratio\": 0.0,\n  \"minimum_defense_ratio\": 0.0,\n  \"defense_target_boost\": 1.0,\n  \"offense_target_boost\": 1.0,\n  \"suppress_offense\": false,\n  \"confidence\": 0.0,\n  \"reasoning\": \"brief metric rationale\"\n}\n\nCompact situation JSON:\n{\"step\": 0, \"total_steps\": 8, \"remaining_steps\": 8, \"base_defense_priority\": 1.35, \"base_offense_priority\": 1.0, \"key_assets_remaining\": 6, \"key_assets_initial\": 6, \"key_asset_ratio\": 1.0, \"strike_ammo_remaining_ratio\": 1.0, \"strike_platforms_ready\": 30, \"active_blue_count\": 20, \"active_red_count\": 4, \"penetration_probabilities\": {\"uav\": 0.06, \"bomber\": 0.12, \"missile_truck\": 0.1, \"tank\": 0.04}, \"defensive_watchlist\": [{\"name\": \"B18\", \"category\": \"bomber\", \"urgency_score\": 110.3665, \"penetration_probability\": 0.12, \"closing_speed\": 10.9, \"value\": 1020.0}, {\"name\": \"B13\", \"category\": \"bomber\", \"urgency_score\": 108.9207, \"penetration_probability\": 0.12, \"closing_speed\": 10.6, \"value\": 1020.0}, {\"name\": \"B8\", \"category\": \"bomber\", \"urgency_score\": 107.4748, \"penetration_probability\": 0.12, \"closing_speed\": 10.3, \"value\": 1020.0}, {\"name\": \"B3\", \"category\": \"bomber\", \"urgency_score\": 106.029, \"penetration_probability\": 0.12, \"closing_speed\": 10.0, \"value\": 1020.0}, {\"name\": \"B19\", \"category\": \"missile_truck\", \"urgency_score\": 73.1544, \"penetration_probability\": 0.1, \"closing_speed\": 9.81, \"value\": 920.0}, {\"name\": \"B14\", \"category\": \"missile_truck\", \"urgency_score\": 72.2488, \"penetration_probability\": 0.1, \"closing_speed\": 9.54, \"value\": 920.0}, {\"name\": \"B9\", \"category\": \"missile_truck\", \"urgency_score\": 71.3431, \"penetration_probability\": 0.1, \"closing_speed\": 9.27, \"value\": 920.0}, {\"name\": \"B4\", \"category\": \"missile_truck\", \"urgency_score\": 70.4375, \"penetration_probability\": 0.1, \"closing_speed\": 9.0, \"value\": 920.0}], \"offensive_watchlist\": [{\"name\": \"RNode4\", \"category\": \"airfield\", \"node_value_score\": 644.8, \"value\": 1040.0}, {\"name\": \"RNode2\", \"category\": \"command_post\", \"node_value_score\": 588.0, \"value\": 980.0}, {\"name\": \"RNode3\", \"category\": \"ammo_depot\", \"node_value_score\": 560.5, \"value\": 950.0}, {\"name\": \"RNode1\", \"category\": \"radar\", \"node_value_score\": 522.0, \"value\": 900.0}]}\nAllowed targets JSON:\n[\"B1\", \"B2\", \"B3\", \"B4\", \"B5\", \"B6\", \"B7\", \"B8\", \"B9\", \"B10\", \"B11\", \"B12\", \"B13\", \"B14\", \"B15\", \"B16\", \"B17\", \"B18\", \"B19\", \"B20\", \"RNode1\", \"RNode2\", \"RNode3\", \"RNode4\"]",
+      "raw_response": "",
+      "latency_ms": 6651.877,
+      "strategy": null,
+      "error": "No JSON object found in LLM response",
+      "usage": {
+        "prompt_tokens": 1345,
+        "completion_tokens": 450,
+        "total_tokens": 1795,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 450
+        },
+        "prompt_cache_hit_tokens": 1280,
+        "prompt_cache_miss_tokens": 65
+      }
+    }
+  },
+  {
+    "step": 1,
+    "adopted": false,
+    "fallback_reason": "llm_error:No JSON object found in LLM response",
+    "base_priorities": {
+      "defense": 1.35,
+      "offense": 1.0
+    },
+    "used_priorities": {
+      "defense": 1.35,
+      "offense": 1.0
+    },
+    "priority_targets_used": [],
+    "priority_targets_by_mission": {
+      "defense": [],
+      "offense": []
+    },
+    "target_boosts_used": {
+      "defense": 1.0,
+      "offense": 1.0
+    },
+    "safety_gate": {
+      "triggered": false,
+      "floor": 0.0,
+      "reason": "not_evaluated"
+    },
+    "llm": {
+      "prompt": "You control Phase4 policy knobs only. active_blue are incoming defense threats; active_red are counterstrike nodes.\nGoal: improve combat_effect_score = strike_efficiency - weapon_cost - threat_damage while preserving key assets and coverage.\nRules: use defensive_watchlist first when asset risk is high; use offensive_watchlist only when defense is stable. Do not boost every target.\nRatio rubric: emergency defense 0.88-0.98; high defense 0.75-0.87; balanced 0.55-0.74; exploitation 0.25-0.54; pure offense 0.05-0.24.\nBoost rubric: defense_target_boost 1.20-1.55 for urgent blue threats; offense_target_boost 1.05-1.25 for selected red nodes; use 1.0 for no boost.\nSet suppress_offense=true if key_asset_ratio<=0.5 or active_blue_count >= 4*max(1, active_red_count).\nReturn exactly this JSON schema with numeric fields in range and target names from allowed_targets only:\n{\n  \"situation_assessment\": \"brief risk state\",\n  \"intent\": \"brief step intent\",\n  \"primary_threat\": \"one allowed target or risk phrase\",\n  \"defense_priority_targets\": [\"blue_target_name\"],\n  \"offense_priority_targets\": [\"red_target_name\"],\n  \"resource_conservation\": 0.0,\n  \"defense_offense_ratio\": 0.0,\n  \"minimum_defense_ratio\": 0.0,\n  \"defense_target_boost\": 1.0,\n  \"offense_target_boost\": 1.0,\n  \"suppress_offense\": false,\n  \"confidence\": 0.0,\n  \"reasoning\": \"brief metric rationale\"\n}\n\nCompact situation JSON:\n{\"step\": 1, \"total_steps\": 8, \"remaining_steps\": 7, \"base_defense_priority\": 1.35, \"base_offense_priority\": 1.0, \"key_assets_remaining\": 6, \"key_assets_initial\": 6, \"key_asset_ratio\": 1.0, \"strike_ammo_remaining_ratio\": 1.0, \"strike_platforms_ready\": 30, \"active_blue_count\": 20, \"active_red_count\": 4, \"penetration_probabilities\": {\"uav\": 0.06, \"bomber\": 0.12, \"missile_truck\": 0.1, \"tank\": 0.04}, \"defensive_watchlist\": [{\"name\": \"B3\", \"category\": \"bomber\", \"urgency_score\": 139.3524, \"penetration_probability\": 0.12, \"closing_speed\": 10.0, \"value\": 1020.0}, {\"name\": \"B8\", \"category\": \"bomber\", \"urgency_score\": 120.423, \"penetration_probability\": 0.12, \"closing_speed\": 10.3, \"value\": 1020.0}, {\"name\": \"B18\", \"category\": \"bomber\", \"urgency_score\": 110.3665, \"penetration_probability\": 0.12, \"closing_speed\": 10.9, \"value\": 1020.0}, {\"name\": \"B13\", \"category\": \"bomber\", \"urgency_score\": 108.9207, \"penetration_probability\": 0.12, \"closing_speed\": 10.6, \"value\": 1020.0}, {\"name\": \"B4\", \"category\": \"missile_truck\", \"urgency_score\": 99.9542, \"penetration_probability\": 0.1, \"closing_speed\": 9.0, \"value\": 920.0}, {\"name\": \"B9\", \"category\": \"missile_truck\", \"urgency_score\": 87.3002, \"penetration_probability\": 0.1, \"closing_speed\": 9.27, \"value\": 920.0}, {\"name\": \"B14\", \"category\": \"missile_truck\", \"urgency_score\": 74.2924, \"penetration_probability\": 0.1, \"closing_speed\": 9.54, \"value\": 920.0}, {\"name\": \"B19\", \"category\": \"missile_truck\", \"urgency_score\": 73.1544, \"penetration_probability\": 0.1, \"closing_speed\": 9.81, \"value\": 920.0}], \"offensive_watchlist\": [{\"name\": \"RNode4\", \"category\": \"airfield\", \"node_value_score\": 644.8, \"value\": 1040.0}, {\"name\": \"RNode2\", \"category\": \"command_post\", \"node_value_score\": 588.0, \"value\": 980.0}, {\"name\": \"RNode3\", \"category\": \"ammo_depot\", \"node_value_score\": 560.5, \"value\": 950.0}, {\"name\": \"RNode1\", \"category\": \"radar\", \"node_value_score\": 522.0, \"value\": 900.0}]}\nAllowed targets JSON:\n[\"B1\", \"B2\", \"B3\", \"B4\", \"B5\", \"B6\", \"B7\", \"B8\", \"B9\", \"B10\", \"B11\", \"B12\", \"B13\", \"B14\", \"B15\", \"B16\", \"B17\", \"B18\", \"B19\", \"B20\", \"RNode1\", \"RNode2\", \"RNode3\", \"RNode4\"]",
+      "raw_response": "",
+      "latency_ms": 7481.085,
+      "strategy": null,
+      "error": "No JSON object found in LLM response",
+      "usage": {
+        "prompt_tokens": 1345,
+        "completion_tokens": 450,
+        "total_tokens": 1795,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 450
+        },
+        "prompt_cache_hit_tokens": 1280,
+        "prompt_cache_miss_tokens": 65
+      }
+    }
+  },
+  {
+    "step": 2,
+    "adopted": false,
+    "fallback_reason": "llm_error:No JSON object found in LLM response",
+    "base_priorities": {
+      "defense": 1.35,
+      "offense": 1.0
+    },
+    "used_priorities": {
+      "defense": 1.35,
+      "offense": 1.0
+    },
+    "priority_targets_used": [],
+    "priority_targets_by_mission": {
+      "defense": [],
+      "offense": []
+    },
+    "target_boosts_used": {
+      "defense": 1.0,
+      "offense": 1.0
+    },
+    "safety_gate": {
+      "triggered": false,
+      "floor": 0.0,
+      "reason": "not_evaluated"
+    },
+    "llm": {
+      "prompt": "You control Phase4 policy knobs only. active_blue are incoming defense threats; active_red are counterstrike nodes.\nGoal: improve combat_effect_score = strike_efficiency - weapon_cost - threat_damage while preserving key assets and coverage.\nRules: use defensive_watchlist first when asset risk is high; use offensive_watchlist only when defense is stable. Do not boost every target.\nRatio rubric: emergency defense 0.88-0.98; high defense 0.75-0.87; balanced 0.55-0.74; exploitation 0.25-0.54; pure offense 0.05-0.24.\nBoost rubric: defense_target_boost 1.20-1.55 for urgent blue threats; offense_target_boost 1.05-1.25 for selected red nodes; use 1.0 for no boost.\nSet suppress_offense=true if key_asset_ratio<=0.5 or active_blue_count >= 4*max(1, active_red_count).\nReturn exactly this JSON schema with numeric fields in range and target names from allowed_targets only:\n{\n  \"situation_assessment\": \"brief risk state\",\n  \"intent\": \"brief step intent\",\n  \"primary_threat\": \"one allowed target or risk phrase\",\n  \"defense_priority_targets\": [\"blue_target_name\"],\n  \"offense_priority_targets\": [\"red_target_name\"],\n  \"resource_conservation\": 0.0,\n  \"defense_offense_ratio\": 0.0,\n  \"minimum_defense_ratio\": 0.0,\n  \"defense_target_boost\": 1.0,\n  \"offense_target_boost\": 1.0,\n  \"suppress_offense\": false,\n  \"confidence\": 0.0,\n  \"reasoning\": \"brief metric rationale\"\n}\n\nCompact situation JSON:\n{\"step\": 2, \"total_steps\": 8, \"remaining_steps\": 6, \"base_defense_priority\": 1.35, \"base_offense_priority\": 1.0, \"key_assets_remaining\": 6, \"key_assets_initial\": 6, \"key_asset_ratio\": 1.0, \"strike_ammo_remaining_ratio\": 0.993333, \"strike_platforms_ready\": 30, \"active_blue_count\": 20, \"active_red_count\": 3, \"penetration_probabilities\": {\"uav\": 0.06, \"bomber\": 0.12, \"missile_truck\": 0.1, \"tank\": 0.04}, \"defensive_watchlist\": [{\"name\": \"B3\", \"category\": \"bomber\", \"urgency_score\": 194.8914, \"penetration_probability\": 0.12, \"closing_speed\": 10.0, \"value\": 1020.0}, {\"name\": \"B8\", \"category\": \"bomber\", \"urgency_score\": 178.4083, \"penetration_probability\": 0.12, \"closing_speed\": 10.3, \"value\": 1020.0}, {\"name\": \"B13\", \"category\": \"bomber\", \"urgency_score\": 161.4101, \"penetration_probability\": 0.12, \"closing_speed\": 10.6, \"value\": 1020.0}, {\"name\": \"B18\", \"category\": \"bomber\", \"urgency_score\": 143.897, \"penetration_probability\": 0.12, \"closing_speed\": 10.9, \"value\": 1020.0}, {\"name\": \"B4\", \"category\": \"missile_truck\", \"urgency_score\": 133.1604, \"penetration_probability\": 0.1, \"closing_speed\": 9.0, \"value\": 920.0}, {\"name\": \"B9\", \"category\": \"missile_truck\", \"urgency_score\": 121.9424, \"penetration_probability\": 0.1, \"closing_speed\": 9.27, \"value\": 920.0}, {\"name\": \"B14\", \"category\": \"missile_truck\", \"urgency_score\": 110.3961, \"penetration_probability\": 0.1, \"closing_speed\": 9.54, \"value\": 920.0}, {\"name\": \"B19\", \"category\": \"missile_truck\", \"urgency_score\": 98.5215, \"penetration_probability\": 0.1, \"closing_speed\": 9.81, \"value\": 920.0}], \"offensive_watchlist\": [{\"name\": \"RNode4\", \"category\": \"airfield\", \"node_value_score\": 644.8, \"value\": 1040.0}, {\"name\": \"RNode2\", \"category\": \"command_post\", \"node_value_score\": 588.0, \"value\": 980.0}, {\"name\": \"RNode3\", \"category\": \"ammo_depot\", \"node_value_score\": 560.5, \"value\": 950.0}]}\nAllowed targets JSON:\n[\"B1\", \"B2\", \"B3\", \"B4\", \"B5\", \"B6\", \"B7\", \"B8\", \"B9\", \"B10\", \"B11\", \"B12\", \"B13\", \"B14\", \"B15\", \"B16\", \"B17\", \"B18\", \"B19\", \"B20\", \"RNode2\", \"RNode3\", \"RNode4\"]",
+      "raw_response": "",
+      "latency_ms": 6992.892,
+      "strategy": null,
+      "error": "No JSON object found in LLM response",
+      "usage": {
+        "prompt_tokens": 1308,
+        "completion_tokens": 450,
+        "total_tokens": 1758,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 450
+        },
+        "prompt_cache_hit_tokens": 1280,
+        "prompt_cache_miss_tokens": 28
+      }
+    }
+  },
+  {
+    "step": 3,
+    "adopted": false,
+    "fallback_reason": "llm_error:No JSON object found in LLM response",
+    "base_priorities": {
+      "defense": 1.35,
+      "offense": 1.0
+    },
+    "used_priorities": {
+      "defense": 1.35,
+      "offense": 1.0
+    },
+    "priority_targets_used": [],
+    "priority_targets_by_mission": {
+      "defense": [],
+      "offense": []
+    },
+    "target_boosts_used": {
+      "defense": 1.0,
+      "offense": 1.0
+    },
+    "safety_gate": {
+      "triggered": false,
+      "floor": 0.0,
+      "reason": "not_evaluated"
+    },
+    "llm": {
+      "prompt": "You control Phase4 policy knobs only. active_blue are incoming defense threats; active_red are counterstrike nodes.\nGoal: improve combat_effect_score = strike_efficiency - weapon_cost - threat_damage while preserving key assets and coverage.\nRules: use defensive_watchlist first when asset risk is high; use offensive_watchlist only when defense is stable. Do not boost every target.\nRatio rubric: emergency defense 0.88-0.98; high defense 0.75-0.87; balanced 0.55-0.74; exploitation 0.25-0.54; pure offense 0.05-0.24.\nBoost rubric: defense_target_boost 1.20-1.55 for urgent blue threats; offense_target_boost 1.05-1.25 for selected red nodes; use 1.0 for no boost.\nSet suppress_offense=true if key_asset_ratio<=0.5 or active_blue_count >= 4*max(1, active_red_count).\nReturn exactly this JSON schema with numeric fields in range and target names from allowed_targets only:\n{\n  \"situation_assessment\": \"brief risk state\",\n  \"intent\": \"brief step intent\",\n  \"primary_threat\": \"one allowed target or risk phrase\",\n  \"defense_priority_targets\": [\"blue_target_name\"],\n  \"offense_priority_targets\": [\"red_target_name\"],\n  \"resource_conservation\": 0.0,\n  \"defense_offense_ratio\": 0.0,\n  \"minimum_defense_ratio\": 0.0,\n  \"defense_target_boost\": 1.0,\n  \"offense_target_boost\": 1.0,\n  \"suppress_offense\": false,\n  \"confidence\": 0.0,\n  \"reasoning\": \"brief metric rationale\"\n}\n\nCompact situation JSON:\n{\"step\": 3, \"total_steps\": 8, \"remaining_steps\": 5, \"base_defense_priority\": 1.35, \"base_offense_priority\": 1.0, \"key_assets_remaining\": 6, \"key_assets_initial\": 6, \"key_asset_ratio\": 1.0, \"strike_ammo_remaining_ratio\": 0.993333, \"strike_platforms_ready\": 30, \"active_blue_count\": 20, \"active_red_count\": 3, \"penetration_probabilities\": {\"uav\": 0.06, \"bomber\": 0.12, \"missile_truck\": 0.1, \"tank\": 0.04}, \"defensive_watchlist\": [{\"name\": \"B3\", \"category\": \"bomber\", \"urgency_score\": 250.4304, \"penetration_probability\": 0.12, \"closing_speed\": 10.0, \"value\": 1020.0}, {\"name\": \"B8\", \"category\": \"bomber\", \"urgency_score\": 236.3935, \"penetration_probability\": 0.12, \"closing_speed\": 10.3, \"value\": 1020.0}, {\"name\": \"B13\", \"category\": \"bomber\", \"urgency_score\": 221.887, \"penetration_probability\": 0.12, \"closing_speed\": 10.6, \"value\": 1020.0}, {\"name\": \"B18\", \"category\": \"bomber\", \"urgency_score\": 206.911, \"penetration_probability\": 0.12, \"closing_speed\": 10.9, \"value\": 1020.0}, {\"name\": \"B4\", \"category\": \"missile_truck\", \"urgency_score\": 166.3667, \"penetration_probability\": 0.1, \"closing_speed\": 9.0, \"value\": 920.0}, {\"name\": \"B9\", \"category\": \"missile_truck\", \"urgency_score\": 156.5846, \"penetration_probability\": 0.1, \"closing_speed\": 9.27, \"value\": 920.0}, {\"name\": \"B14\", \"category\": \"missile_truck\", \"urgency_score\": 146.4998, \"penetration_probability\": 0.1, \"closing_speed\": 9.54, \"value\": 920.0}, {\"name\": \"B19\", \"category\": \"missile_truck\", \"urgency_score\": 136.1124, \"penetration_probability\": 0.1, \"closing_speed\": 9.81, \"value\": 920.0}], \"offensive_watchlist\": [{\"name\": \"RNode4\", \"category\": \"airfield\", \"node_value_score\": 644.8, \"value\": 1040.0}, {\"name\": \"RNode2\", \"category\": \"command_post\", \"node_value_score\": 588.0, \"value\": 980.0}, {\"name\": \"RNode3\", \"category\": \"ammo_depot\", \"node_value_score\": 560.5, \"value\": 950.0}]}\nAllowed targets JSON:\n[\"B1\", \"B2\", \"B3\", \"B4\", \"B5\", \"B6\", \"B7\", \"B8\", \"B9\", \"B10\", \"B11\", \"B12\", \"B13\", \"B14\", \"B15\", \"B16\", \"B17\", \"B18\", \"B19\", \"B20\", \"RNode2\", \"RNode3\", \"RNode4\"]",
+      "raw_response": "",
+      "latency_ms": 6849.597,
+      "strategy": null,
+      "error": "No JSON object found in LLM response",
+      "usage": {
+        "prompt_tokens": 1307,
+        "completion_tokens": 450,
+        "total_tokens": 1757,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 450
+        },
+        "prompt_cache_hit_tokens": 1280,
+        "prompt_cache_miss_tokens": 27
+      }
+    }
+  },
+  {
+    "step": 4,
+    "adopted": false,
+    "fallback_reason": "llm_error:No JSON object found in LLM response",
+    "base_priorities": {
+      "defense": 1.35,
+      "offense": 1.0
+    },
+    "used_priorities": {
+      "defense": 1.35,
+      "offense": 1.0
+    },
+    "priority_targets_used": [],
+    "priority_targets_by_mission": {
+      "defense": [],
+      "offense": []
+    },
+    "target_boosts_used": {
+      "defense": 1.0,
+      "offense": 1.0
+    },
+    "safety_gate": {
+      "triggered": false,
+      "floor": 0.0,
+      "reason": "not_evaluated"
+    },
+    "llm": {
+      "prompt": "You control Phase4 policy knobs only. active_blue are incoming defense threats; active_red are counterstrike nodes.\nGoal: improve combat_effect_score = strike_efficiency - weapon_cost - threat_damage while preserving key assets and coverage.\nRules: use defensive_watchlist first when asset risk is high; use offensive_watchlist only when defense is stable. Do not boost every target.\nRatio rubric: emergency defense 0.88-0.98; high defense 0.75-0.87; balanced 0.55-0.74; exploitation 0.25-0.54; pure offense 0.05-0.24.\nBoost rubric: defense_target_boost 1.20-1.55 for urgent blue threats; offense_target_boost 1.05-1.25 for selected red nodes; use 1.0 for no boost.\nSet suppress_offense=true if key_asset_ratio<=0.5 or active_blue_count >= 4*max(1, active_red_count).\nReturn exactly this JSON schema with numeric fields in range and target names from allowed_targets only:\n{\n  \"situation_assessment\": \"brief risk state\",\n  \"intent\": \"brief step intent\",\n  \"primary_threat\": \"one allowed target or risk phrase\",\n  \"defense_priority_targets\": [\"blue_target_name\"],\n  \"offense_priority_targets\": [\"red_target_name\"],\n  \"resource_conservation\": 0.0,\n  \"defense_offense_ratio\": 0.0,\n  \"minimum_defense_ratio\": 0.0,\n  \"defense_target_boost\": 1.0,\n  \"offense_target_boost\": 1.0,\n  \"suppress_offense\": false,\n  \"confidence\": 0.0,\n  \"reasoning\": \"brief metric rationale\"\n}\n\nCompact situation JSON:\n{\"step\": 4, \"total_steps\": 8, \"remaining_steps\": 4, \"base_defense_priority\": 1.35, \"base_offense_priority\": 1.0, \"key_assets_remaining\": 5, \"key_assets_initial\": 6, \"key_asset_ratio\": 0.833333, \"strike_ammo_remaining_ratio\": 0.98, \"strike_platforms_ready\": 30, \"active_blue_count\": 19, \"active_red_count\": 2, \"penetration_probabilities\": {\"uav\": 0.06, \"bomber\": 0.12, \"missile_truck\": 0.1, \"tank\": 0.04}, \"defensive_watchlist\": [{\"name\": \"B3\", \"category\": \"bomber\", \"urgency_score\": 305.9694, \"penetration_probability\": 0.12, \"closing_speed\": 10.0, \"value\": 1020.0}, {\"name\": \"B8\", \"category\": \"bomber\", \"urgency_score\": 294.3787, \"penetration_probability\": 0.12, \"closing_speed\": 10.3, \"value\": 1020.0}, {\"name\": \"B13\", \"category\": \"bomber\", \"urgency_score\": 282.3639, \"penetration_probability\": 0.12, \"closing_speed\": 10.6, \"value\": 1020.0}, {\"name\": \"B18\", \"category\": \"bomber\", \"urgency_score\": 269.925, \"penetration_probability\": 0.12, \"closing_speed\": 10.9, \"value\": 1020.0}, {\"name\": \"B4\", \"category\": \"missile_truck\", \"urgency_score\": 199.5729, \"penetration_probability\": 0.1, \"closing_speed\": 9.0, \"value\": 920.0}, {\"name\": \"B9\", \"category\": \"missile_truck\", \"urgency_score\": 191.2268, \"penetration_probability\": 0.1, \"closing_speed\": 9.27, \"value\": 920.0}, {\"name\": \"B14\", \"category\": \"missile_truck\", \"urgency_score\": 182.6036, \"penetration_probability\": 0.1, \"closing_speed\": 9.54, \"value\": 920.0}, {\"name\": \"B19\", \"category\": \"missile_truck\", \"urgency_score\": 173.7033, \"penetration_probability\": 0.1, \"closing_speed\": 9.81, \"value\": 920.0}], \"offensive_watchlist\": [{\"name\": \"RNode4\", \"category\": \"airfield\", \"node_value_score\": 644.8, \"value\": 1040.0}, {\"name\": \"RNode3\", \"category\": \"ammo_depot\", \"node_value_score\": 560.5, \"value\": 950.0}]}\nAllowed targets JSON:\n[\"B2\", \"B3\", \"B4\", \"B5\", \"B6\", \"B7\", \"B8\", \"B9\", \"B10\", \"B11\", \"B12\", \"B13\", \"B14\", \"B15\", \"B16\", \"B17\", \"B18\", \"B19\", \"B20\", \"RNode3\", \"RNode4\"]",
+      "raw_response": "",
+      "latency_ms": 7150.055,
+      "strategy": null,
+      "error": "No JSON object found in LLM response",
+      "usage": {
+        "prompt_tokens": 1266,
+        "completion_tokens": 450,
+        "total_tokens": 1716,
+        "prompt_tokens_details": {
+          "cached_tokens": 1152
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 450
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 114
+      }
+    }
+  },
+  {
+    "step": 5,
+    "adopted": false,
+    "fallback_reason": "llm_error:No JSON object found in LLM response",
+    "base_priorities": {
+      "defense": 1.35,
+      "offense": 1.0
+    },
+    "used_priorities": {
+      "defense": 1.35,
+      "offense": 1.0
+    },
+    "priority_targets_used": [],
+    "priority_targets_by_mission": {
+      "defense": [],
+      "offense": []
+    },
+    "target_boosts_used": {
+      "defense": 1.0,
+      "offense": 1.0
+    },
+    "safety_gate": {
+      "triggered": false,
+      "floor": 0.0,
+      "reason": "not_evaluated"
+    },
+    "llm": {
+      "prompt": "You control Phase4 policy knobs only. active_blue are incoming defense threats; active_red are counterstrike nodes.\nGoal: improve combat_effect_score = strike_efficiency - weapon_cost - threat_damage while preserving key assets and coverage.\nRules: use defensive_watchlist first when asset risk is high; use offensive_watchlist only when defense is stable. Do not boost every target.\nRatio rubric: emergency defense 0.88-0.98; high defense 0.75-0.87; balanced 0.55-0.74; exploitation 0.25-0.54; pure offense 0.05-0.24.\nBoost rubric: defense_target_boost 1.20-1.55 for urgent blue threats; offense_target_boost 1.05-1.25 for selected red nodes; use 1.0 for no boost.\nSet suppress_offense=true if key_asset_ratio<=0.5 or active_blue_count >= 4*max(1, active_red_count).\nReturn exactly this JSON schema with numeric fields in range and target names from allowed_targets only:\n{\n  \"situation_assessment\": \"brief risk state\",\n  \"intent\": \"brief step intent\",\n  \"primary_threat\": \"one allowed target or risk phrase\",\n  \"defense_priority_targets\": [\"blue_target_name\"],\n  \"offense_priority_targets\": [\"red_target_name\"],\n  \"resource_conservation\": 0.0,\n  \"defense_offense_ratio\": 0.0,\n  \"minimum_defense_ratio\": 0.0,\n  \"defense_target_boost\": 1.0,\n  \"offense_target_boost\": 1.0,\n  \"suppress_offense\": false,\n  \"confidence\": 0.0,\n  \"reasoning\": \"brief metric rationale\"\n}\n\nCompact situation JSON:\n{\"step\": 5, \"total_steps\": 8, \"remaining_steps\": 3, \"base_defense_priority\": 1.35, \"base_offense_priority\": 1.0, \"key_assets_remaining\": 5, \"key_assets_initial\": 6, \"key_asset_ratio\": 0.833333, \"strike_ammo_remaining_ratio\": 0.953333, \"strike_platforms_ready\": 30, \"active_blue_count\": 15, \"active_red_count\": 2, \"penetration_probabilities\": {\"uav\": 0.06, \"bomber\": 0.12, \"missile_truck\": 0.1, \"tank\": 0.04}, \"defensive_watchlist\": [{\"name\": \"B3\", \"category\": \"bomber\", \"urgency_score\": 361.5084, \"penetration_probability\": 0.12, \"closing_speed\": 10.0, \"value\": 1020.0}, {\"name\": \"B8\", \"category\": \"bomber\", \"urgency_score\": 352.364, \"penetration_probability\": 0.12, \"closing_speed\": 10.3, \"value\": 1020.0}, {\"name\": \"B13\", \"category\": \"bomber\", \"urgency_score\": 342.8409, \"penetration_probability\": 0.12, \"closing_speed\": 10.6, \"value\": 1020.0}, {\"name\": \"B18\", \"category\": \"bomber\", \"urgency_score\": 332.9391, \"penetration_probability\": 0.12, \"closing_speed\": 10.9, \"value\": 1020.0}, {\"name\": \"B4\", \"category\": \"missile_truck\", \"urgency_score\": 232.7792, \"penetration_probability\": 0.1, \"closing_speed\": 9.0, \"value\": 920.0}, {\"name\": \"B9\", \"category\": \"missile_truck\", \"urgency_score\": 225.8689, \"penetration_probability\": 0.1, \"closing_speed\": 9.27, \"value\": 920.0}, {\"name\": \"B14\", \"category\": \"missile_truck\", \"urgency_score\": 218.7073, \"penetration_probability\": 0.1, \"closing_speed\": 9.54, \"value\": 920.0}, {\"name\": \"B19\", \"category\": \"missile_truck\", \"urgency_score\": 211.2942, \"penetration_probability\": 0.1, \"closing_speed\": 9.81, \"value\": 920.0}], \"offensive_watchlist\": [{\"name\": \"RNode4\", \"category\": \"airfield\", \"node_value_score\": 644.8, \"value\": 1040.0}, {\"name\": \"RNode3\", \"category\": \"ammo_depot\", \"node_value_score\": 560.5, \"value\": 950.0}]}\nAllowed targets JSON:\n[\"B3\", \"B4\", \"B5\", \"B7\", \"B8\", \"B9\", \"B12\", \"B13\", \"B14\", \"B15\", \"B16\", \"B17\", \"B18\", \"B19\", \"B20\", \"RNode3\", \"RNode4\"]",
+      "raw_response": "",
+      "latency_ms": 6819.632,
+      "strategy": null,
+      "error": "No JSON object found in LLM response",
+      "usage": {
+        "prompt_tokens": 1251,
+        "completion_tokens": 450,
+        "total_tokens": 1701,
+        "prompt_tokens_details": {
+          "cached_tokens": 1152
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 450
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 99
+      }
+    }
+  },
+  {
+    "step": 6,
+    "adopted": false,
+    "fallback_reason": "llm_error:No JSON object found in LLM response",
+    "base_priorities": {
+      "defense": 1.35,
+      "offense": 1.0
+    },
+    "used_priorities": {
+      "defense": 1.35,
+      "offense": 1.0
+    },
+    "priority_targets_used": [],
+    "priority_targets_by_mission": {
+      "defense": [],
+      "offense": []
+    },
+    "target_boosts_used": {
+      "defense": 1.0,
+      "offense": 1.0
+    },
+    "safety_gate": {
+      "triggered": false,
+      "floor": 0.0,
+      "reason": "not_evaluated"
+    },
+    "llm": {
+      "prompt": "You control Phase4 policy knobs only. active_blue are incoming defense threats; active_red are counterstrike nodes.\nGoal: improve combat_effect_score = strike_efficiency - weapon_cost - threat_damage while preserving key assets and coverage.\nRules: use defensive_watchlist first when asset risk is high; use offensive_watchlist only when defense is stable. Do not boost every target.\nRatio rubric: emergency defense 0.88-0.98; high defense 0.75-0.87; balanced 0.55-0.74; exploitation 0.25-0.54; pure offense 0.05-0.24.\nBoost rubric: defense_target_boost 1.20-1.55 for urgent blue threats; offense_target_boost 1.05-1.25 for selected red nodes; use 1.0 for no boost.\nSet suppress_offense=true if key_asset_ratio<=0.5 or active_blue_count >= 4*max(1, active_red_count).\nReturn exactly this JSON schema with numeric fields in range and target names from allowed_targets only:\n{\n  \"situation_assessment\": \"brief risk state\",\n  \"intent\": \"brief step intent\",\n  \"primary_threat\": \"one allowed target or risk phrase\",\n  \"defense_priority_targets\": [\"blue_target_name\"],\n  \"offense_priority_targets\": [\"red_target_name\"],\n  \"resource_conservation\": 0.0,\n  \"defense_offense_ratio\": 0.0,\n  \"minimum_defense_ratio\": 0.0,\n  \"defense_target_boost\": 1.0,\n  \"offense_target_boost\": 1.0,\n  \"suppress_offense\": false,\n  \"confidence\": 0.0,\n  \"reasoning\": \"brief metric rationale\"\n}\n\nCompact situation JSON:\n{\"step\": 6, \"total_steps\": 8, \"remaining_steps\": 2, \"base_defense_priority\": 1.35, \"base_offense_priority\": 1.0, \"key_assets_remaining\": 5, \"key_assets_initial\": 6, \"key_asset_ratio\": 0.833333, \"strike_ammo_remaining_ratio\": 0.933333, \"strike_platforms_ready\": 30, \"active_blue_count\": 12, \"active_red_count\": 2, \"penetration_probabilities\": {\"uav\": 0.06, \"bomber\": 0.12, \"missile_truck\": 0.1, \"tank\": 0.04}, \"defensive_watchlist\": [{\"name\": \"B3\", \"category\": \"bomber\", \"urgency_score\": 417.0474, \"penetration_probability\": 0.12, \"closing_speed\": 10.0, \"value\": 1020.0}, {\"name\": \"B8\", \"category\": \"bomber\", \"urgency_score\": 410.3492, \"penetration_probability\": 0.12, \"closing_speed\": 10.3, \"value\": 1020.0}, {\"name\": \"B18\", \"category\": \"bomber\", \"urgency_score\": 395.9531, \"penetration_probability\": 0.12, \"closing_speed\": 10.9, \"value\": 1020.0}, {\"name\": \"B4\", \"category\": \"missile_truck\", \"urgency_score\": 265.9854, \"penetration_probability\": 0.1, \"closing_speed\": 9.0, \"value\": 920.0}, {\"name\": \"B9\", \"category\": \"missile_truck\", \"urgency_score\": 260.5111, \"penetration_probability\": 0.1, \"closing_speed\": 9.27, \"value\": 920.0}, {\"name\": \"B14\", \"category\": \"missile_truck\", \"urgency_score\": 254.811, \"penetration_probability\": 0.1, \"closing_speed\": 9.54, \"value\": 920.0}, {\"name\": \"B19\", \"category\": \"missile_truck\", \"urgency_score\": 248.8851, \"penetration_probability\": 0.1, \"closing_speed\": 9.81, \"value\": 920.0}, {\"name\": \"B7\", \"category\": \"uav\", \"urgency_score\": 165.4167, \"penetration_probability\": 0.06, \"closing_speed\": 12.36, \"value\": 830.0}], \"offensive_watchlist\": [{\"name\": \"RNode4\", \"category\": \"airfield\", \"node_value_score\": 644.8, \"value\": 1040.0}, {\"name\": \"RNode3\", \"category\": \"ammo_depot\", \"node_value_score\": 560.5, \"value\": 950.0}]}\nAllowed targets JSON:\n[\"B3\", \"B4\", \"B5\", \"B7\", \"B8\", \"B9\", \"B12\", \"B14\", \"B15\", \"B18\", \"B19\", \"B20\", \"RNode3\", \"RNode4\"]",
+      "raw_response": "",
+      "latency_ms": 6800.249,
+      "strategy": null,
+      "error": "No JSON object found in LLM response",
+      "usage": {
+        "prompt_tokens": 1237,
+        "completion_tokens": 450,
+        "total_tokens": 1687,
+        "prompt_tokens_details": {
+          "cached_tokens": 1152
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 450
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 85
+      }
+    }
+  },
+  {
+    "step": 7,
+    "adopted": false,
+    "fallback_reason": "llm_error:No JSON object found in LLM response",
+    "base_priorities": {
+      "defense": 1.35,
+      "offense": 1.0
+    },
+    "used_priorities": {
+      "defense": 1.35,
+      "offense": 1.0
+    },
+    "priority_targets_used": [],
+    "priority_targets_by_mission": {
+      "defense": [],
+      "offense": []
+    },
+    "target_boosts_used": {
+      "defense": 1.0,
+      "offense": 1.0
+    },
+    "safety_gate": {
+      "triggered": false,
+      "floor": 0.0,
+      "reason": "not_evaluated"
+    },
+    "llm": {
+      "prompt": "You control Phase4 policy knobs only. active_blue are incoming defense threats; active_red are counterstrike nodes.\nGoal: improve combat_effect_score = strike_efficiency - weapon_cost - threat_damage while preserving key assets and coverage.\nRules: use defensive_watchlist first when asset risk is high; use offensive_watchlist only when defense is stable. Do not boost every target.\nRatio rubric: emergency defense 0.88-0.98; high defense 0.75-0.87; balanced 0.55-0.74; exploitation 0.25-0.54; pure offense 0.05-0.24.\nBoost rubric: defense_target_boost 1.20-1.55 for urgent blue threats; offense_target_boost 1.05-1.25 for selected red nodes; use 1.0 for no boost.\nSet suppress_offense=true if key_asset_ratio<=0.5 or active_blue_count >= 4*max(1, active_red_count).\nReturn exactly this JSON schema with numeric fields in range and target names from allowed_targets only:\n{\n  \"situation_assessment\": \"brief risk state\",\n  \"intent\": \"brief step intent\",\n  \"primary_threat\": \"one allowed target or risk phrase\",\n  \"defense_priority_targets\": [\"blue_target_name\"],\n  \"offense_priority_targets\": [\"red_target_name\"],\n  \"resource_conservation\": 0.0,\n  \"defense_offense_ratio\": 0.0,\n  \"minimum_defense_ratio\": 0.0,\n  \"defense_target_boost\": 1.0,\n  \"offense_target_boost\": 1.0,\n  \"suppress_offense\": false,\n  \"confidence\": 0.0,\n  \"reasoning\": \"brief metric rationale\"\n}\n\nCompact situation JSON:\n{\"step\": 7, \"total_steps\": 8, \"remaining_steps\": 1, \"base_defense_priority\": 1.35, \"base_offense_priority\": 1.0, \"key_assets_remaining\": 2, \"key_assets_initial\": 6, \"key_asset_ratio\": 0.333333, \"strike_ammo_remaining_ratio\": 0.92, \"strike_platforms_ready\": 30, \"active_blue_count\": 10, \"active_red_count\": 2, \"penetration_probabilities\": {\"uav\": 0.06, \"bomber\": 0.12, \"missile_truck\": 0.1, \"tank\": 0.04}, \"defensive_watchlist\": [{\"name\": \"B8\", \"category\": \"bomber\", \"urgency_score\": 468.3345, \"penetration_probability\": 0.12, \"closing_speed\": 10.3, \"value\": 1020.0}, {\"name\": \"B18\", \"category\": \"bomber\", \"urgency_score\": 458.9672, \"penetration_probability\": 0.12, \"closing_speed\": 10.9, \"value\": 1020.0}, {\"name\": \"B4\", \"category\": \"missile_truck\", \"urgency_score\": 299.1917, \"penetration_probability\": 0.1, \"closing_speed\": 9.0, \"value\": 920.0}, {\"name\": \"B9\", \"category\": \"missile_truck\", \"urgency_score\": 295.1533, \"penetration_probability\": 0.1, \"closing_speed\": 9.27, \"value\": 920.0}, {\"name\": \"B14\", \"category\": \"missile_truck\", \"urgency_score\": 290.9148, \"penetration_probability\": 0.1, \"closing_speed\": 9.54, \"value\": 920.0}, {\"name\": \"B19\", \"category\": \"missile_truck\", \"urgency_score\": 286.476, \"penetration_probability\": 0.1, \"closing_speed\": 9.81, \"value\": 920.0}, {\"name\": \"B12\", \"category\": \"uav\", \"urgency_score\": 188.3242, \"penetration_probability\": 0.06, \"closing_speed\": 12.72, \"value\": 830.0}, {\"name\": \"B5\", \"category\": \"tank\", \"urgency_score\": 57.2367, \"penetration_probability\": 0.04, \"closing_speed\": 8.0, \"value\": 770.0}], \"offensive_watchlist\": [{\"name\": \"RNode4\", \"category\": \"airfield\", \"node_value_score\": 644.8, \"value\": 1040.0}, {\"name\": \"RNode3\", \"category\": \"ammo_depot\", \"node_value_score\": 560.5, \"value\": 950.0}]}\nAllowed targets JSON:\n[\"B4\", \"B5\", \"B8\", \"B9\", \"B12\", \"B14\", \"B15\", \"B18\", \"B19\", \"B20\", \"RNode3\", \"RNode4\"]",
+      "raw_response": "",
+      "latency_ms": 6570.342,
+      "strategy": null,
+      "error": "No JSON object found in LLM response",
+      "usage": {
+        "prompt_tokens": 1226,
+        "completion_tokens": 450,
+        "total_tokens": 1676,
+        "prompt_tokens_details": {
+          "cached_tokens": 1152
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 450
+        },
+        "prompt_cache_hit_tokens": 1152,
+        "prompt_cache_miss_tokens": 74
+      }
+    }
+  }
+]
